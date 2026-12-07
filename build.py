@@ -161,7 +161,7 @@ FOOTER = '''<footer>
             <li><a href="rulebook.html">[[Rulebook::規則手冊]]</a></li>
             <li><a href="faq.html">[[FAQ::常見問題]]</a></li>
             <li><a href="contact.html">[[Contact Us::聯絡我們]]</a></li>
-            <li><a href="mailto:ebim.light@ebim-benchmark.org">ebim.light@ebim-benchmark.org</a></li>
+            <li><a href="mailto:ebim.sn@ebim-benchmark.org">ebim.sn@ebim-benchmark.org</a></li>
           </ul>
         </div>
       </div>
