@@ -1,7 +1,7 @@
   <header class="hero small">
     <div class="container">
       <div class="breadcrumb"><a href="index.html">[[Home::首頁]]</a> / [[Competition::競賽]]</div>
-      <h1>[[The EBiM-Light <span class="grad">Competition</span>::EBiM-Light <span class="grad">競賽</span>]]</h1>
+      <h1>[[The EBiM-SN <span class="grad">Competition</span>::EBiM-SN <span class="grad">競賽</span>]]</h1>
       <p class="subtitle">[[Three tracks on a low-cost mobile bimanual robot, evaluated with full autonomy from Isaac Sim to the real world.::在低成本移動式雙臂機器人上進行三個賽道，從 Isaac Sim 到真實世界，全程以全自主方式評測。]]</p>
       <div class="btn-row" style="margin-bottom:28px">
         <a class="btn btn-primary" href="register.html">[[Register::報名]]</a>
@@ -9,7 +9,7 @@
       </div>
       <div class="toc">
         <a href="#why">[[Why this benchmark::為什麼辦這個競賽]]</a>
-        <a href="#compare">[[EBiM vs EBiM-Light::EBiM 與 Light 比較]]</a>
+        <a href="#compare">[[EBiM vs EBiM-SN::EBiM 與 EBiM-SN 比較]]</a>
         <a href="#mechanism">[[Three-stage mechanism::三階段機制]]</a>
         <a href="#benchmark">[[The benchmark::Benchmark 設計]]</a>
         <a href="#tracks">[[Tasks::賽道任務]]</a>
@@ -34,9 +34,9 @@
       <div class="section-head reveal" style="max-width:860px">
         <div class="kicker">[[Why this benchmark::為什麼辦這個競賽]]</div>
         <h2>[[A lightweight, low-cost version of the international EBiM competition::國際賽 EBiM 的輕量、低成本版本]]</h2>
-        <p>[[EBiM-Light is the dual SO-101 adaptation of the EBiM (Embodied Bimanual Manipulation) benchmark. It adapts the three tracks of
+        <p>[[EBiM-SN is the dual SO-101 adaptation of the EBiM (Embodied Bimanual Manipulation) benchmark. It adapts the three tracks of
           the full benchmark and runs them on open-source, low-cost hardware so that more university teams can take part.
-          Teams develop robot algorithms for cable routing, thermal pad pick-and-place, and long-horizon placement and pickup (such as table items or logistics items): first in simulation, then on the real robot.::EBiM-Light 是 EBiM（具身雙臂操作）Benchmark 的雙 SO-101 版本。它改編完整版的三個賽道，
+          Teams develop robot algorithms for cable routing, thermal pad pick-and-place, and long-horizon placement and pickup (such as table items or logistics items): first in simulation, then on the real robot.::EBiM-SN 是 EBiM（具身雙臂操作）Benchmark 的雙 SO-101 版本。它改編完整版的三個賽道，
           並改用開源低成本硬體，讓更多大學團隊能參加。競賽團隊將開發能自主完成線纜佈線、導熱墊取放或長程的物品放置與拾取（如餐桌物件或物流物件）的機器人演算法：先在模擬環境中進行，再到實體機器人上驗證。]]</p>
       </div>
       <div class="grid g3">
@@ -51,13 +51,13 @@
   <section id="compare" style="padding-top:0">
     <div class="container">
       <div class="section-head reveal">
-        <div class="kicker">[[EBiM vs EBiM-Light::EBiM 與 EBiM-Light 比較]]</div>
-        <h2>[[How EBiM-Light differs from the full EBiM benchmark::EBiM-Light 與完整版 EBiM 的差異]]</h2>
+        <div class="kicker">[[EBiM vs EBiM-SN::EBiM 與 EBiM-SN 比較]]</div>
+        <h2>[[How EBiM-SN differs from the full EBiM benchmark::EBiM-SN 與完整版 EBiM 的差異]]</h2>
         <p>[[See the full benchmark at <a href="https://ebim-benchmark.github.io/" target="_blank" rel="noopener">ebim-benchmark.github.io ↗</a>. Track 1 fixtures follow <a href="https://manipulation-net.org/" target="_blank" rel="noopener">ManipulationNet ↗</a>.::完整版 Benchmark 請見 <a href="https://ebim-benchmark.github.io/" target="_blank" rel="noopener">ebim-benchmark.github.io ↗</a>；Track 1 的夾具板來自 <a href="https://manipulation-net.org/" target="_blank" rel="noopener">ManipulationNet ↗</a>。]]</p>
       </div>
       <div class="table-wrap reveal">
         <table>
-          <thead><tr><th></th><th>[[EBiM 2026 (full)::EBiM 2026（完整版）]]</th><th>EBiM-Light 2026</th></tr></thead>
+          <thead><tr><th></th><th>[[EBiM 2026 (full)::EBiM 2026（完整版）]]</th><th>EBiM-SN 2026</th></tr></thead>
           <tbody>
             <tr><td><b>[[Robot::機器人]]</b></td><td>Mobile FR3 Duo</td><td>[[TurtleBot 4 + 2 × SO-ARM101 (6-DoF)::TurtleBot 4 + 2 × SO-ARM101（六軸）]]</td></tr>
             <tr><td><b>[[Participants::參賽對象]]</b></td><td>[[Open worldwide::全球開放]]</td><td>[[University students in Taiwan (any background)::台灣大專院校學生（不限背景）]]</td></tr>
@@ -124,7 +124,7 @@
     <div class="container">
       <div class="section-head reveal">
         <div class="kicker">[[The benchmark::Benchmark 設計]]</div>
-        <h2>[[What makes up EBiM-Light::EBiM-Light 的組成]]</h2>
+        <h2>[[What makes up EBiM-SN::EBiM-SN 的組成]]</h2>
       </div>
       <div class="grid g3">
         <div class="card reveal"><div class="num">01</div><h3>[[Task suite::任務組]]</h3><p>[[Cable routing, thermal pad pick-and-place and a long-horizon service cycle.::線纜佈線、導熱墊取放與長程服務流程。]]</p></div>
@@ -184,7 +184,7 @@
           </div>
         </div>
         <div>
-          <figure class="fig"><img src="{{root}}img/track1-cable-routing.jpg" alt="[[Dual SO-101 robot routing a red cable on a fixture board::雙 SO-101 機器人在夾具板上佈紅色線纜]]" loading="lazy" /><figcaption>[[Cable routing on the EBiM-Light platform::EBiM-Light 平台上的線纜佈線]]</figcaption></figure>
+          <figure class="fig"><img src="{{root}}img/track1-cable-routing.jpg" alt="[[Dual SO-101 robot routing a red cable on a fixture board::雙 SO-101 機器人在夾具板上佈紅色線纜]]" loading="lazy" /><figcaption>[[Cable routing on the EBiM-SN platform::EBiM-SN 平台上的線纜佈線]]</figcaption></figure>
           <div class="task-figs">
             <figure class="fig contain"><img src="{{root}}img/track1-board.jpg" alt="[[Fixture board layout::夾具板配置]]" loading="lazy" /><figcaption>[[Fixture board (ManipulationNet)::夾具板（ManipulationNet）]]</figcaption></figure>
             <figure class="fig contain"><img src="{{root}}img/track1-sim.jpg" alt="[[Cable routing path in Isaac Sim::Isaac Sim 中的佈線路徑]]" loading="lazy" /><figcaption>[[Routing path in Isaac Sim::Isaac Sim 中的佈線路徑]]</figcaption></figure>
@@ -321,8 +321,8 @@
         <div class="kicker">[[Competition platform::競賽平台]]</div>
         <h2>[[Low-cost mobile bimanual robot::低成本移動式雙臂機器人]]</h2>
         <p>[[Two SO-ARM101 arms on a TurtleBot 4. Open-source hardware and software lower the barrier for university teams,
-          and the compact footprint suits the 100 cm aisles and 30 cm tables of the EBiM-Light arena.::TurtleBot 4 搭載兩支 SO-ARM101。開源軟硬體降低大學團隊的參賽門檻，
-          精簡的體積也適合 EBiM-Light 場地的 100 cm 走道與 30 cm 桌面。]]</p>
+          and the compact footprint suits the 100 cm aisles and 30 cm tables of the EBiM-SN arena.::TurtleBot 4 搭載兩支 SO-ARM101。開源軟硬體降低大學團隊的參賽門檻，
+          精簡的體積也適合 EBiM-SN 場地的 100 cm 走道與 30 cm 桌面。]]</p>
       </div>
       <div class="grid g2" style="gap:32px;align-items:start">
         <figure class="fig reveal"><img src="{{root}}img/platform.jpg" alt="[[Prototype and render of the platform::平台實體原型與渲染]]" loading="lazy" /><figcaption>[[Prototype (left) and design render (right)::實體原型（左）與設計渲染（右）]]</figcaption></figure>

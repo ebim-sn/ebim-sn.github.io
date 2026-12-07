@@ -1,6 +1,6 @@
-# EBiM-Light 2026 Website
+# EBiM-SN 2026 Website
 
-Static bilingual website (English / 繁體中文) for **EBiM-Light 2026**, the Embodied Bimanual Manipulation Competition (dual SO-101 adaptation).
+Static bilingual website (English / 繁體中文) for **EBiM-SN 2026**, the Embodied Bimanual Manipulation Competition (dual SO-101 adaptation).
 
 Live: https://ebim-sn.github.io/ (繁中: `/zh-tw/`)
 
@@ -37,7 +37,7 @@ After changing `css/style.css` or `js/main.js`, bump `ASSET_VERSION` in `build.p
 ## TODO (waiting for information)
 
 - Contact form, community channels
-- Content follows "EBiM-Light Competition Introduction and Policies.pdf" (Nov 30, 2026) and the rulebook (now src/rulebook.html, transcribed from the organizers' Google Doc); submission format, venues and prize allocation are still TBA
+- Content follows "EBiM-SN Competition Introduction and Policies.pdf" (Nov 30, 2026) and the rulebook (now src/rulebook.html, transcribed from the organizers' Google Doc); submission format, venues and prize allocation are still TBA
 - Industry sponsors (Jetson, RTX / DGX Spark: in discussion), prizes. Organizer logos come from hidden slide 4 of the deck (img/logos/)
 - GitHub repo for code and submission format, rulebook (eligibility, process and safety metrics)
 - Workshop program, Open Day details, validation site venues

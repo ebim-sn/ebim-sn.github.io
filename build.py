@@ -25,29 +25,29 @@ LANGS = {
 # page key -> (file, title, description)
 PAGES = {
     'home': ('index.html',
-             '[[EBiM-Light 2026 · Embodied Bimanual Manipulation Robot Competition::EBiM-Light 2026 · 具身雙臂機器人競賽]]',
-             '[[EBiM-Light 2026 is a robot competition for university students in Taiwan: train a mobile robot with two SO-101 arms in NVIDIA Isaac Lab, then compete in the real-robot final in Taipei. Registration Dec 1–31, 2026, no entry fee.'
-             '::EBiM-Light 2026 是為台灣大專院校學生舉辦的雙臂機器人競賽：先在 NVIDIA Isaac Lab 模擬初選，前 15 隊取得實體機器人並於台北參加實機決賽。2026/12/1–12/31 報名，免報名費。]]'),
-    'competition': ('competition.html', '[[Competition::競賽內容]] · EBiM-Light 2026',
-                    '[[EBiM-Light 2026 eligibility, schedule, course requirement, tracks, scoring rules and prizes.::EBiM-Light 2026 參賽資格、賽程、指定課程、賽道、計分規則與獎品。]]'),
-    'results': ('results.html', '[[Final Results::決賽結果]] · EBiM-Light 2026',
-                '[[Final results of EBiM-Light 2026.::EBiM-Light 2026 決賽結果。]]'),
-    'workshop': ('workshop.html', '[[Workshop::工作坊]] · EBiM-Light 2026',
-                 '[[The EBiM-Light workshop at the real-robot final in Taipei.::台北實機決賽的 EBiM-Light 工作坊。]]'),
-    'resources': ('resources.html', '[[Learning & Compute::學習與算力]] · EBiM-Light 2026',
-                  '[[Training courses and computing resources for EBiM-Light 2026 teams.::EBiM-Light 2026 隊伍可使用的訓練課程與算力資源。]]'),
-    'register': ('register.html', '[[Register::報名]] · EBiM-Light 2026',
-                 '[[How to register a team for EBiM-Light 2026.::EBiM-Light 2026 隊伍報名方式。]]'),
-    'partners': ('partners.html', '[[Partners::合作夥伴]] · EBiM-Light 2026',
-                 '[[Partners and supporters of EBiM-Light 2026.::EBiM-Light 2026 的合作夥伴與支持單位。]]'),
-    'openday': ('openday.html', '[[Open Day::開放參觀日]] · EBiM-Light 2026',
-                '[[EBiM-Light 2026 Open Day.::EBiM-Light 2026 開放參觀日。]]'),
-    'rulebook': ('rulebook.html', '[[Rulebook::規則手冊]] · EBiM-Light 2026',
-                 '[[Official rules for the three EBiM-Light 2026 tracks: cable routing, thermal pad pick-and-place and the service robot challenge.::EBiM-Light 2026 三個賽道的正式規則：線纜佈線、導熱墊取放與服務機器人挑戰。]]'),
-    'faq': ('faq.html', '[[FAQ::常見問題]] · EBiM-Light 2026',
-            '[[Frequently asked questions about EBiM-Light 2026.::EBiM-Light 2026 常見問題。]]'),
-    'contact': ('contact.html', '[[Contact::聯絡我們]] · EBiM-Light 2026',
-                '[[Contact the EBiM-Light 2026 organizers.::聯絡 EBiM-Light 2026 主辦單位。]]'),
+             '[[EBiM-SN 2026 · Embodied Bimanual Manipulation Robot Competition::EBiM-SN 2026 · 具身雙臂機器人競賽]]',
+             '[[EBiM-SN 2026 is a robot competition for university students in Taiwan: train a mobile robot with two SO-101 arms in NVIDIA Isaac Lab, then compete in the real-robot final in Taipei. Registration Dec 1–31, 2026, no entry fee.'
+             '::EBiM-SN 2026 是為台灣大專院校學生舉辦的雙臂機器人競賽：先在 NVIDIA Isaac Lab 模擬初選，前 15 隊取得實體機器人並於台北參加實機決賽。2026/12/1–12/31 報名，免報名費。]]'),
+    'competition': ('competition.html', '[[Competition::競賽內容]] · EBiM-SN 2026',
+                    '[[EBiM-SN 2026 eligibility, schedule, course requirement, tracks, scoring rules and prizes.::EBiM-SN 2026 參賽資格、賽程、指定課程、賽道、計分規則與獎品。]]'),
+    'results': ('results.html', '[[Final Results::決賽結果]] · EBiM-SN 2026',
+                '[[Final results of EBiM-SN 2026.::EBiM-SN 2026 決賽結果。]]'),
+    'workshop': ('workshop.html', '[[Workshop::工作坊]] · EBiM-SN 2026',
+                 '[[The EBiM-SN workshop at the real-robot final in Taipei.::台北實機決賽的 EBiM-SN 工作坊。]]'),
+    'resources': ('resources.html', '[[Learning & Compute::學習與算力]] · EBiM-SN 2026',
+                  '[[Training courses and computing resources for EBiM-SN 2026 teams.::EBiM-SN 2026 隊伍可使用的訓練課程與算力資源。]]'),
+    'register': ('register.html', '[[Register::報名]] · EBiM-SN 2026',
+                 '[[How to register a team for EBiM-SN 2026.::EBiM-SN 2026 隊伍報名方式。]]'),
+    'partners': ('partners.html', '[[Partners::合作夥伴]] · EBiM-SN 2026',
+                 '[[Partners and supporters of EBiM-SN 2026.::EBiM-SN 2026 的合作夥伴與支持單位。]]'),
+    'openday': ('openday.html', '[[Open Day::開放參觀日]] · EBiM-SN 2026',
+                '[[EBiM-SN 2026 Open Day.::EBiM-SN 2026 開放參觀日。]]'),
+    'rulebook': ('rulebook.html', '[[Rulebook::規則手冊]] · EBiM-SN 2026',
+                 '[[Official rules for the three EBiM-SN 2026 tracks: cable routing, thermal pad pick-and-place and the service robot challenge.::EBiM-SN 2026 三個賽道的正式規則：線纜佈線、導熱墊取放與服務機器人挑戰。]]'),
+    'faq': ('faq.html', '[[FAQ::常見問題]] · EBiM-SN 2026',
+            '[[Frequently asked questions about EBiM-SN 2026.::EBiM-SN 2026 常見問題。]]'),
+    'contact': ('contact.html', '[[Contact::聯絡我們]] · EBiM-SN 2026',
+                '[[Contact the EBiM-SN 2026 organizers.::聯絡 EBiM-SN 2026 主辦單位。]]'),
 }
 
 # Navbar: (label, href, page key, [dropdown items (label, href)])
@@ -62,7 +62,7 @@ NAV = [
     ]),
     ('[[Competition::競賽]]', 'competition.html', 'competition', [
         ('[[Why This Benchmark::為什麼辦這個競賽]]', 'competition.html#why'),
-        ('[[EBiM vs EBiM-Light::EBiM 與 Light 比較]]', 'competition.html#compare'),
+        ('[[EBiM vs EBiM-SN::EBiM 與 EBiM-SN 比較]]', 'competition.html#compare'),
         ('[[Three-Stage Mechanism::三階段機制]]', 'competition.html#mechanism'),
         ('[[The Benchmark::Benchmark 設計]]', 'competition.html#benchmark'),
         ('[[Tasks::賽道任務]]', 'competition.html#tracks'),
@@ -119,7 +119,7 @@ def nav_html(page, lang, file):
     zh_cur = ' class="cur" aria-current="true"' if lang == 'zh' else ''
     return f'''<nav class="nav" id="site-nav">
     <div class="container">
-      <a class="nav-logo" href="index.html">EBiM<span>-Light</span> 2026</a>
+      <a class="nav-logo" href="index.html">EBiM<span>-SN</span> 2026</a>
       <ul class="nav-links">{''.join(items)}</ul>
       <div class="lang-switch" role="group" aria-label="Language / 語言">{GLOBE}<a href="{en_href}" hreflang="en" lang="en"{en_cur}>EN</a><a href="{zh_href}" hreflang="zh-Hant" lang="zh-Hant"{zh_cur}>中文</a></div>
       <button class="nav-toggle" aria-label="[[Menu::選單]]" aria-expanded="false">☰</button>
@@ -131,7 +131,7 @@ FOOTER = '''<footer>
     <div class="container">
       <div class="cols">
         <div>
-          <a class="nav-logo" href="index.html">EBiM<span>-Light</span> 2026</a>
+          <a class="nav-logo" href="index.html">EBiM<span>-SN</span> 2026</a>
           <p style="margin-top:12px">[[Embodied Bimanual Manipulation Competition — Dual SO-101 adaptation. Courses → Simulation → Real-robot final.::具身雙臂操作競賽：雙 SO-101 版本。課程 → 模擬 → 實機決賽。]]</p>
         </div>
         <div>
@@ -166,7 +166,7 @@ FOOTER = '''<footer>
         </div>
       </div>
       <div class="bottom">
-        <span>© 2026 [[The EBiM-Light Organizing Committee::EBiM-Light 籌備委員會]]</span>
+        <span>© 2026 [[The EBiM-SN Organizing Committee::EBiM-SN 籌備委員會]]</span>
         <span>[[This site uses Google Analytics to count visits.::本網站使用 Google Analytics 統計瀏覽量。]]</span>
         <span>[[Final in Taipei · Late May 2027::決賽 · 台北 · 2027 年 5 月底]]</span>
       </div>
@@ -254,8 +254,8 @@ def jsonld(page, lang):
     data = {
         '@context': 'https://schema.org',
         '@type': 'WebSite',
-        'name': 'EBiM-Light 2026',
-        'alternateName': ['EBiM-Light', 'EBiM Light Challenge 2026',
+        'name': 'EBiM-SN 2026',
+        'alternateName': ['EBiM-SN', 'EBiM-SN Challenge 2026',
                           '[[Embodied Bimanual Manipulation Competition::具身雙臂操作競賽]]'],
         'url': url,
         'inLanguage': LANGS[lang]['html_lang'],
@@ -271,7 +271,7 @@ def write_404():
 <head>
   <meta charset="utf-8" />
 {ga_snippet()}  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>404 · EBiM-Light 2026</title>
+  <title>404 · EBiM-SN 2026</title>
   <meta name="robots" content="noindex" />
   <link rel="icon" href="/img/favicon.svg" type="image/svg+xml" />
   <link href="https://fonts.googleapis.com/css2?{FONTS['zh']}&display=swap" rel="stylesheet" />
@@ -331,7 +331,7 @@ def render(page, lang):
   <meta name="description" content="{desc}" />
   <link rel="canonical" href="{en_url if lang == 'en' else zh_url}" />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="EBiM-Light 2026" />
+  <meta property="og:site_name" content="EBiM-SN 2026" />
   <meta property="og:title" content="{title}" />
   <meta property="og:description" content="{desc}" />
   <meta property="og:url" content="{en_url if lang == 'en' else zh_url}" />
