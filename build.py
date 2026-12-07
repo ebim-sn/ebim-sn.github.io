@@ -13,7 +13,7 @@ import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SITE_URL = 'https://ebim-light.github.io/'
+SITE_URL = 'https://ebim-sn.github.io/'
 GA_ID = 'G-GD01VQ840G'  # Google Analytics 4 measurement ID (G-XXXXXXXXXX); empty = no tracking
 ASSET_VERSION = '14'
 
