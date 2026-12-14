@@ -533,6 +533,11 @@ section.dark .placeholder h3 { color: #fff; }
 .sponsor-row .org-card { flex: 1; height: auto; }
 .org-card.sponsor { justify-content: center; min-height: 170px; }
 .org-card.sponsor .org-logo img { max-height: 48px; max-width: min(260px, 80%); }
+/* MSI's white wordmark needs contrast. Crop only the transparent margins. */
+.org-card.sponsor .org-logo img.msi {
+  width: 190px; max-width: 100%; max-height: 76px; aspect-ratio: 5 / 2; object-fit: cover;
+  background: var(--bg-dark); border-radius: 8px;
+}
 .sponsor-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 .sponsor-grid .org-card.sponsor { min-height: 140px; }
 .org-card.open { border-style: dashed; background: transparent; }
