@@ -2,7 +2,7 @@
     <div class="container">
       <div class="breadcrumb"><a href="index.html">[[Home::首頁]]</a> / [[Competition::競賽]]</div>
       <h1>[[The EBiM-SN <span class="grad">Competition</span>::EBiM-SN <span class="grad">競賽</span>]]</h1>
-      <p class="subtitle">[[Three tracks on a low-cost mobile bimanual robot, evaluated with full autonomy from Isaac Sim to the real world.::在低成本移動式雙臂機器人上進行三個賽道，從 Isaac Sim 到真實世界，全程以全自主方式評測。]]</p>
+      <p class="subtitle">[[Train a compact dual-arm mobile robot in Isaac Lab to tackle three tasks autonomously. The top 15 teams compete on real robots in Taipei.::在 Isaac Lab 訓練小型雙臂移動機器人，自主完成三項任務。晉級的 15 支隊伍將在台北參加實機決賽。]]</p>
       <div class="btn-row" style="margin-bottom:28px">
         <a class="btn btn-primary" href="register.html">[[Register::報名]]</a>
         <a class="btn btn-ghost" href="rulebook.html">[[Rulebook::規則手冊]]</a>
@@ -33,16 +33,13 @@
     <div class="container">
       <div class="section-head reveal" style="max-width:860px">
         <div class="kicker">[[Why this benchmark::為什麼辦這個競賽]]</div>
-        <h2>[[A lightweight, low-cost version of the international EBiM competition::國際賽 EBiM 的輕量、低成本版本]]</h2>
-        <p>[[EBiM-SN is the dual SO-101 adaptation of the EBiM (Embodied Bimanual Manipulation) benchmark. It adapts the three tracks of
-          the full benchmark and runs them on open-source, low-cost hardware so that more university teams can take part.
-          Teams develop robot algorithms for cable routing, thermal pad pick-and-place, and long-horizon placement and pickup (such as table items or logistics items): first in simulation, then on the real robot.::EBiM-SN 是 EBiM（具身雙臂操作）Benchmark 的雙 SO-101 版本。它改編完整版的三個賽道，
-          並改用開源低成本硬體，讓更多大學團隊能參加。競賽團隊將開發能自主完成線纜佈線、導熱墊取放或長程的物品放置與拾取（如餐桌物件或物流物件）的機器人演算法：先在模擬環境中進行，再到實體機器人上驗證。]]</p>
+        <h2>[[Adapting EBiM for university teams in Taiwan::為台灣大專院校改編的 EBiM 競賽]]</h2>
+        <p>[[EBiM-SN adapts three tasks from the Embodied Bimanual Manipulation (EBiM) benchmark for a mobile robot with two SO-101 arms. Teams from any field can develop control policies in Isaac Lab to route a cable, place a thermal pad and carry out a table service task. The organizers provide the robots for real-world testing.::EBiM-SN 改編自 EBiM（具身雙臂操作）基準測試的三項任務，使用搭載兩支 SO-101 機械手臂的移動機器人。各科系學生都能在 Isaac Lab 開發控制策略，挑戰線纜佈線、散熱墊取放與餐桌服務，再使用主辦單位提供的實體機器人進行驗證。]]</p>
       </div>
       <div class="grid g3">
         <div class="card reveal"><div class="icon">{{icon:bot}}</div><h3>[[Full autonomy only::僅限全自主]]</h3><p>[[No teleoperation. Only full autonomy is evaluated.::不可遙控操作，只評全自主運作。]]</p></div>
-        <div class="card reveal"><div class="icon">{{icon:flag}}</div><h3>[[3 tracks, ranked separately::3 個賽道，分開排名]]</h3><p>[[Each track has its own ranking.::每個賽道各自排名。]]</p></div>
-        <div class="card reveal"><div class="icon">{{icon:repeat}}</div><h3>[[Sim → Real::模擬 → 實機]]</h3><p>[[Isaac Sim pre-selection decides who advances to real-robot evaluation.::由 Isaac Sim 初選決定誰晉級實機評測。]]</p></div>
+        <div class="card reveal"><div class="icon">{{icon:flag}}</div><h3>[[Track and overall rankings::賽道排名與總排名]]</h3><p>[[Each track is scored and ranked separately. Cumulative scores across all three tracks determine the overall ranking.::三個賽道各自計分及排名，總排名依三個賽道的累積成績決定。]]</p></div>
+        <div class="card reveal"><div class="icon">{{icon:repeat}}</div><h3>[[Sim → Real::模擬 → 實機]]</h3><p>[[Fifteen teams advance from simulation to real-robot testing.::透過線上模擬賽選出 15 支隊伍進入實機階段。]]</p></div>
       </div>
     </div>
   </section>
@@ -57,19 +54,19 @@
       </div>
       <div class="table-wrap reveal">
         <table>
-          <thead><tr><th></th><th>[[EBiM 2026 (full)::EBiM 2026（完整版）]]</th><th>EBiM-SN 2026</th></tr></thead>
+          <thead><tr><th></th><th>[[EBiM 2026 (full)::EBiM 2026（完整版）]]</th><th>EBiM-SN 2027</th></tr></thead>
           <tbody>
-            <tr><td><b>[[Robot::機器人]]</b></td><td>Mobile FR3 Duo</td><td>[[TurtleBot 4 + 2 × SO-ARM101 (6-DoF)::TurtleBot 4 + 2 × SO-ARM101（六軸）]]</td></tr>
+            <tr><td><b>[[Robot::機器人]]</b></td><td>Mobile FR3 Duo</td><td>[[TurtleBot 4 + 2 × SO-101 (6-DoF)::TurtleBot 4 + 2 × SO-101（六軸）]]</td></tr>
             <tr><td><b>[[Participants::參賽對象]]</b></td><td>[[Open worldwide::全球開放]]</td><td>[[University students in Taiwan (any background)::台灣大專院校學生（不限背景）]]</td></tr>
             <tr><td><b>[[Simulation::模擬]]</b></td><td>Isaac Sim / MuJoCo / Genesis</td><td>Isaac Sim / Isaac Lab</td></tr>
             <tr><td><b>[[Real-robot venues::實機場地]]</b></td><td>[[Hamburg, Munich, Shanghai::漢堡、慕尼黑、上海]]</td><td>[[Designated venues (to be announced)::指定場地（另行公告）]]</td></tr>
             <tr><td><b>[[Final::決賽]]</b></td><td>[[Real-world validation at partner labs::於合作實驗室進行實機驗證]]</td><td>[[Real-robot final in Taipei, late May 2027::2027 年 5 月底於台北舉行實機決賽]]</td></tr>
             <tr><td><b>[[Arena::場地]]</b></td><td>[[150 cm aisles::150 cm 走道]]</td><td>[[100 cm aisles, Moxboda tables (H 30 cm, Ø 70 cm)::100 cm 走道、Moxboda 圓桌（高 30 cm、直徑 70 cm）]]</td></tr>
             <tr><td><b>Track 1</b></td><td>[[Cable Routing &amp; Plugging, 30-minute limit::線纜佈線與插接，限時 30 分鐘]]</td><td>[[Cable Routing on a scaled-down 20 × 20 cm board, 60-minute limit::於縮小的 20 × 20 cm 板上佈線，限時 60 分鐘]]</td></tr>
-            <tr><td><b>Track 2</b></td><td>[[Thermal pad placement, P × O × IoU::導熱墊放置，P × O × IoU]]</td><td>[[Same scoring; only 3 memory modules as candidate targets::相同計分；候選目標只有 3 條記憶體模組]]</td></tr>
-            <tr><td><b>Track 3</b></td><td>[[Assisted Living &amp; Feeding: 4 stages incl. feeding, max 16 pts::輔助生活與餵食：含餵食共 4 階段，滿分 16 分]]</td><td>[[Service Robot Challenge: 3 stages (no feeding), max 10 pts::服務機器人挑戰：3 階段（無餵食），滿分 10 分]]</td></tr>
+            <tr><td><b>Track 2</b></td><td>[[Thermal pad placement, P × O × IoU::散熱墊放置，P × O × IoU]]</td><td>[[Same scoring; only 3 memory modules as candidate targets::相同計分；候選目標只有 3 條記憶體模組]]</td></tr>
+            <tr><td><b>Track 3</b></td><td>[[Assisted Living &amp; Feeding: 4 stages incl. feeding, max 16 pts::輔助生活與餵食：含餵食共 4 階段，滿分 16 分]]</td><td>[[Service Robot Challenge: 3 stages (no feeding), max 10 pts::服務型機器人挑戰：3 階段（無餵食），滿分 10 分]]</td></tr>
             <tr><td><b>[[Metrics::指標]]</b></td><td>[[Outcome (ranked) + process + safety gates::結果（排名）+ 過程 + 安全門檻]]</td><td>[[Primary metric + tie-breaker; see the <a href="rulebook.html">rulebook</a>::主要指標 + 同分比較；詳見<a href="rulebook.html">規則手冊</a>]]</td></tr>
-            <tr><td><b>[[Resources for teams::隊伍資源]]</b></td><td>[[Compute grants from partners::合作夥伴提供的算力補助]]</td><td>[[NVIDIA DLI courses and sponsored GPU compute; real robots for the top 15 teams::NVIDIA DLI 課程與贊助 GPU 算力；前 15 隊取得實體機器人]]</td></tr>
+            <tr><td><b>[[Resources for teams::隊伍資源]]</b></td><td>[[Compute grants from partners::合作夥伴提供的算力補助]]</td><td>[[NVIDIA DLI courses and sponsored GPU compute; robot access for the top 15 teams::NVIDIA DLI 課程與贊助 GPU 算力，前 15 隊可使用實體機器人]]</td></tr>
           </tbody>
         </table>
       </div>
@@ -82,7 +79,7 @@
       <div class="section-head reveal">
         <div class="kicker">[[Three-stage mechanism::三階段機制]]</div>
         <h2>[[Three stages::三階段賽程]]</h2>
-        <p>[[Registration opens in December 2026. Deadlines and announcement dates follow the official schedule below.::賽程預計於 2026 年 12 月受理報名。報名截止日、模擬交件截止日及晉級名單公布日，請以正式賽程公告為準。]]</p>
+        <p>[[Register Dec 1–31, 2026. See the <a href="#timeline">full schedule</a> for submission deadlines and results.::報名期間為 2026/12/1 至 12/31。交件期限與晉級名單公布日期請見<a href="#timeline">重要時程</a>。]]</p>
       </div>
       <div class="grid g3">
         <div class="card stage-card reveal">
@@ -100,9 +97,9 @@
           <div class="stage-label">[[Online simulation pre-selection::線上模擬初選]]</div>
           <div class="when">[[Feb – Mar 2027::2027/02 – 03]]</div>
           <ul>
-            <li>[[Earn the designated OpenUSD certification.::取得指定 OpenUSD 認證（Certification）。]]</li>
+            <li>[[Earn the OpenUSD Foundations certification (NCA-OFW) by Mar 13, 2027.::於 2027/3/13 前取得 OpenUSD Foundations 認證（NCA-OFW）。]]</li>
             <li>[[Develop and test an autonomous control policy in Isaac Lab and submit a runnable simulation entry. Submission method, file format and number of resubmissions will be announced.::在 Isaac Lab 開發並測試自主控制策略，提交可執行的模擬作品。提交方式、檔案格式與重交次數另行公告。]]</li>
-            <li>[[9 teams advance to the real-robot stage based on simulation results. Another 6 teams are selected through a repechage / wildcard round; rules will be announced.::依模擬表現遴選 9 隊進入實機階段。另有 6 隊將透過復活賽、外卡資格賽徵選，徵選規則另行公告。]]</li>
+            <li>[[The organizers will announce the top 9 teams on Mar 19 and the 6 teams that advance through the repechage and wildcard round on Apr 14.::3/19 公布直接晉級的前 9 隊，4/14 再公布經復活賽及外卡賽晉級的 6 隊。]]</li>
           </ul>
         </div>
         <div class="card stage-card reveal">
@@ -110,9 +107,9 @@
           <div class="stage-label">[[Real-robot validation &amp; final::實機驗證與決賽]]</div>
           <div class="when">[[Mar – May 2027 · Final submission May 18 · Final late May::2027/03 – 05 · 5/18 最終交件 · 5 月底決賽]]</div>
           <ul>
-            <li>[[Selected teams test the bimanual robot at designated venues, submit their final control policy, and complete the autonomous tasks of all tracks on the real robot.::入選隊伍在指定場地測試雙臂機器人，提交最終版控制策略，並以實機完成所有賽道的自主任務。]]</li>
+            <li>[[The 15 finalists test and fine-tune their policies on robots provided by the organizers at designated venues. They submit their final policies by May 18.::晉級的 15 隊在指定場地使用主辦單位提供的實體機器人測試及調整控制策略，於 5/18 前提交最終版本。]]</li>
             <li>[[The final is planned in Taipei; exact date, venue and test slots will be announced.::決賽規劃於臺北舉行，確切日期、場館及場測時段另行公告。]]</li>
-            <li>[[Ranked by real-robot results in each track and the tie-breakers below. Prize allocation will be announced.::依各賽道的實機成績及下列同分比較順序排名。獎項與獎品分配另行公告。]]</li>
+            <li>[[The overall ranking uses cumulative scores from all three tracks in the real-robot final.::決賽總排名依三個賽道的實機累積成績決定。]]</li>
           </ul>
         </div>
       </div>
@@ -127,11 +124,11 @@
         <h2>[[What makes up EBiM-SN::EBiM-SN 的組成]]</h2>
       </div>
       <div class="grid g3">
-        <div class="card reveal"><div class="num">01</div><h3>[[Task suite::任務組]]</h3><p>[[Cable routing, thermal pad pick-and-place and a long-horizon service cycle.::線纜佈線、導熱墊取放與長程服務流程。]]</p></div>
+        <div class="card reveal"><div class="num">01</div><h3>[[Task suite::任務組]]</h3><p>[[Cable routing, thermal pad pick-and-place and a long-horizon service cycle.::線纜佈線、散熱墊取放與長程服務流程。]]</p></div>
         <div class="card reveal"><div class="num">02</div><h3>[[Metrics::評測指標]]</h3><p>[[A primary metric and a tie-breaker per track (see Tasks below).::每個賽道有主要指標與同分比較（見下方賽道任務）。]]</p>
           <p style="margin:10px 0 0">[[Full details, including process and safety rules, are in the <a href="rulebook.html">rulebook</a>.::完整細節（含過程與安全規定）以<a href="rulebook.html">規則手冊</a>為準。]]</p></div>
         <div class="card reveal"><div class="num">03</div><h3>[[Sim-to-real protocol::模擬到實機流程]]</h3><p>[[Same tasks and scoring rules in Isaac Sim and on the real robot.::Isaac Sim 與實機使用相同任務與計分規則。]]</p></div>
-        <div class="card reveal"><div class="num">04</div><h3>[[Low-cost open hardware::低成本開源硬體]]</h3><p>[[Two SO-ARM101 arms on a TurtleBot 4.::TurtleBot 4 搭載兩支 SO-ARM101。]]</p></div>
+        <div class="card reveal"><div class="num">04</div><h3>[[Compact mobile platform::小型移動平台]]</h3><p>[[Two SO-101 arms on a TurtleBot 4.::TurtleBot 4 搭載兩支 SO-101。]]</p></div>
         <div class="card reveal"><div class="num">05</div><h3>[[Leaderboard::排行榜]]</h3><p>[[Simulation and real-world results on a leaderboard.::模擬與實機成績都會列在排行榜上。]]</p></div>
         <div class="card reveal"><div class="num">06</div><h3>[[Benchmark report::Benchmark 報告]]</h3><p>[[A benchmark report is published after the final.::決賽後發表 Benchmark 報告。]]</p></div>
       </div>
@@ -161,7 +158,7 @@
           </div>
           <h4>[[Scenario::任務情境]]</h4>
           <ul>
-            <li>[[Route the cable per the given configuration, fixture sequence and direction::依指定的配置、夾具順序與方向完成線纜佈線]]</li>
+            <li>[[Route and secure the cable in the specified order and direction. The routing must pass verification at the Y-shaped checkpoints.::依指定順序與方向將線纜穿過夾具並固定，佈線須在 Y 形檢查點通過驗證。]]</li>
             <li>[[Only full autonomy is evaluated: no teleoperation::只評全自主運作，不可遙控操作]]</li>
             <li>[[60-minute time limit per attempt::每次嘗試限時 60 分鐘]]</li>
             <li>[[The task board is scaled down from the full EBiM version::任務板由完整版 EBiM 縮小]]</li>
@@ -184,7 +181,7 @@
           </div>
         </div>
         <div>
-          <figure class="fig"><img src="{{root}}img/track1-cable-routing.jpg" alt="[[Dual SO-101 robot routing a red cable on a fixture board::雙 SO-101 機器人在夾具板上佈紅色線纜]]" loading="lazy" /><figcaption>[[Cable routing on the EBiM-SN platform::EBiM-SN 平台上的線纜佈線]]</figcaption></figure>
+          <figure class="fig"><img src="{{root}}img/track1-cable-routing.jpg?v=2" width="1280" height="720" alt="[[Dual-arm robot guiding a red cable through fixtures on a board::雙臂機器人將紅色線纜穿過板上的夾具]]" loading="lazy" /><figcaption>[[Cable routing on the EBiM-SN platform::EBiM-SN 平台上的線纜佈線]]</figcaption></figure>
           <div class="task-figs">
             <figure class="fig contain"><img src="{{root}}img/track1-board.jpg" alt="[[Fixture board layout::夾具板配置]]" loading="lazy" /><figcaption>[[Fixture board (ManipulationNet)::夾具板（ManipulationNet）]]</figcaption></figure>
             <figure class="fig contain"><img src="{{root}}img/track1-sim.jpg" alt="[[Cable routing path in Isaac Sim::Isaac Sim 中的佈線路徑]]" loading="lazy" /><figcaption>[[Routing path in Isaac Sim::Isaac Sim 中的佈線路徑]]</figcaption></figure>
@@ -196,12 +193,12 @@
       <div class="task reveal" id="track2">
         <div>
           <span class="tag">Track 2</span><span class="tag green">[[High-Precision Placement::高精度放置]]</span>
-          <h3>[[Thermal Pad Pick-and-Place::導熱墊取放]]</h3>
-          <p class="lead">[[Industrial electronics manufacturing: Thermal Interface Material (TIM) assembly benchmark.::工業電子製造情境：導熱介面材料（TIM）組裝 Benchmark。]]</p>
-          <div class="track-summary"><div><small>[[Targets::目標]]</small><b>[[3 memory modules (random)::3 條記憶體模組（隨機）]]</b></div><div><small>[[Mode::模式]]</small><b>[[Full autonomy only::僅限全自主]]</b></div><div><small>[[Primary metric::主要指標]]</small><b>P × O × IoU</b></div><div><small>[[Then::其次]]</small><b>[[Raw IoU → time::原始 IoU → 時間]]</b></div></div>
+          <h3>[[Thermal Pad Pick-and-Place::散熱墊取放]]</h3>
+          <p class="lead">[[Align a thermal pad with the assigned memory module, as in electronics assembly.::模擬電子製造流程，將散熱墊精準貼合至指定的記憶體模組。]]</p>
+          <div class="track-summary"><div><small>[[Targets::目標]]</small><b>[[1 of 3 memory modules::3 條記憶體模組中隨機指定 1 條]]</b></div><div><small>[[Mode::模式]]</small><b>[[Full autonomy only::僅限全自主]]</b></div><div><small>[[Primary metric::主要指標]]</small><b>P × O × IoU</b></div><div><small>[[Then::其次]]</small><b>[[Raw IoU → time::原始 IoU → 時間]]</b></div></div>
           <h4>[[Scenario::任務情境]]</h4>
           <ul>
-            <li>[[Pick a thermal pad and place it on a randomly assigned target::夾取一片導熱墊，放到隨機指定的目標上]]</li>
+            <li>[[Pick a thermal pad and place it on a randomly assigned target::夾取一片散熱墊，放到隨機指定的目標上]]</li>
             <li>[[Only 3 memory modules are used as candidate targets::候選目標只有 3 條記憶體模組]]</li>
             <li>[[Keep correct orientation: wrong orientation scores 0::必須保持正確方向：方向錯誤即得 0 分]]</li>
             <li>[[Placement accuracy scored by IoU (0.0 – 1.0)::放置精度以 IoU（0.0 – 1.0）計分]]</li>
@@ -231,10 +228,10 @@
           </div>
         </div>
         <div>
-          <figure class="fig"><img src="{{root}}img/track2-thermal-pad.jpg" alt="[[Robot picking a thermal pad next to three memory modules::機器人在三條記憶體模組旁夾取導熱墊]]" loading="lazy" /><figcaption>[[Thermal pad and three candidate memory modules::導熱墊與三條候選記憶體模組]]</figcaption></figure>
+          <figure class="fig"><img src="{{root}}img/track2-thermal-pad.jpg?v=2" width="1280" height="720" alt="[[Robot positioning a thermal pad over a memory module::機器人將散熱墊對準記憶體模組]]" loading="lazy" /><figcaption>[[Aligning the thermal pad with the target module::將散熱墊對準目標記憶體模組]]</figcaption></figure>
           <div class="task-figs">
             <figure class="fig contain"><img src="{{root}}img/track2-sim.jpg" alt="[[Simulation assets::模擬素材]]" loading="lazy" /><figcaption>[[Simulation assets::模擬素材]]</figcaption></figure>
-            <figure class="fig contain"><img src="{{root}}img/track2-pad-deform.png" alt="[[Deformable pad model::可變形導熱墊模型]]" loading="lazy" /><figcaption>[[Deformable pad model::可變形導熱墊模型]]</figcaption></figure>
+            <figure class="fig contain"><img src="{{root}}img/track2-pad-deform.png" alt="[[Deformable pad model::可變形散熱墊模型]]" loading="lazy" /><figcaption>[[Deformable pad model::可變形散熱墊模型]]</figcaption></figure>
           </div>
         </div>
       </div>
@@ -243,8 +240,8 @@
         <div class="grid g2" style="gap:40px">
           <div>
             <span class="tag">Track 3</span><span class="tag green">[[Long-Horizon Embodied Manipulation::長程具身操作]]</span>
-            <h3>[[Service Robot Challenge::服務機器人挑戰]]</h3>
-            <p class="lead">[[Full service cycle: table setup → bean recovery → cleanup, across the Kitchen, Dining and Garbage Collection areas. Objects: cup, bowl of coffee beans, spoon.::完整服務流程：布置餐桌 → 回收咖啡豆 → 清理，橫跨廚房區、用餐區與垃圾回收區。物品：杯子、一碗咖啡豆、湯匙。]]</p>
+            <h3>[[Service Robot Challenge::服務型機器人挑戰]]</h3>
+            <p class="lead">[[The robot navigates to the assigned table, sets it with a cup, a bowl of coffee beans and a spoon, transfers the beans to a collection container and returns the tableware.::機器人移動至指定餐桌，擺放杯子、裝有咖啡豆的碗與湯匙，再將咖啡豆倒入回收容器，最後歸還餐具。]]</p>
           <div class="track-summary"><div><small>[[Max score::滿分]]</small><b>[[10 pts, 3 stages::10 分，3 階段]]</b></div><div><small>[[Mode::模式]]</small><b>[[Full autonomy only::僅限全自主]]</b></div><div><small>[[Ranked by::排名依據]]</small><b>[[Highest completed stage::完成的最高階段]]</b></div><div><small>[[Then::其次]]</small><b>[[Total score → time::總分 → 時間]]</b></div></div>
             <h4>[[Stages &amp; scoring (max 10 pts)::階段與配分（滿分 10 分）]]</h4>
             <div class="score-bar">
@@ -279,12 +276,12 @@
         </div>
         <div class="stage-figs">
           <div class="card">
-            <div class="track-img"><img src="{{root}}img/track3-stage1.jpg" alt="[[Stage 1: table setup::Stage 1：布置餐桌]]" loading="lazy" /></div>
+            <div class="track-img"><img src="{{root}}img/track3-stage1.jpg?v=2" width="1280" height="720" alt="[[Dual-arm mobile robot placing a cup beside a plate and bowl::雙臂移動機器人將杯子擺在盤子與碗旁]]" loading="lazy" /></div>
             <span class="tag">[[Stage 1 · 3 pts::Stage 1 · 3 分]]</span>
             <h3>[[Table Setup::布置餐桌]]</h3>
             <ul>
               <li>[[Transport cup, bowl (with coffee beans) and spoon from Kitchen to Dining Area::把杯子、碗（裝有咖啡豆）與湯匙從廚房區送到用餐區]]</li>
-              <li>[[Three randomly assigned targets: one for the cup, one adjacent to the robot head for bowl and spoon::三個隨機指定的目標：一個放杯子，碗與湯匙放在機器人頭部旁]]</li>
+              <li>[[Place the cup at its assigned target and the bowl and spoon together at the target next to the robot head::將杯子放在指定位置，碗與湯匙一起放在機器人頭部旁的指定位置]]</li>
               <li>[[Stage complete when every object sits at its assigned location::所有物品都到達指定位置即完成此階段]]</li>
             </ul>
           </div>
@@ -319,15 +316,15 @@
     <div class="container">
       <div class="section-head reveal">
         <div class="kicker">[[Competition platform::競賽平台]]</div>
-        <h2>[[Low-cost mobile bimanual robot::低成本移動式雙臂機器人]]</h2>
-        <p>[[Two SO-ARM101 arms on a TurtleBot 4. Open-source hardware and software lower the barrier for university teams,
-          and the compact footprint suits the 100 cm aisles and 30 cm tables of the EBiM-SN arena.::TurtleBot 4 搭載兩支 SO-ARM101。開源軟硬體降低大學團隊的參賽門檻，
+        <h2>[[Compact Dual-Arm Mobile Robot::小型雙臂移動機器人]]</h2>
+        <p>[[Two SO-101 arms on a TurtleBot 4. Open-source hardware and software lower the barrier for university teams,
+          and the compact footprint suits the 100 cm aisles and 30 cm tables of the EBiM-SN arena.::TurtleBot 4 搭載兩支 SO-101。開源軟硬體降低大學團隊的參賽門檻，
           精簡的體積也適合 EBiM-SN 場地的 100 cm 走道與 30 cm 桌面。]]</p>
       </div>
       <div class="grid g2" style="gap:32px;align-items:start">
         <figure class="fig reveal"><img src="{{root}}img/platform.jpg" alt="[[Prototype and render of the platform::平台實體原型與渲染]]" loading="lazy" /><figcaption>[[Prototype (left) and design render (right)::實體原型（左）與設計渲染（右）]]</figcaption></figure>
         <div class="spec reveal">
-          <div><small>[[Arms::手臂]]</small><b>[[2 × SO-ARM101, 6-DoF::2 × SO-ARM101，六軸]]</b></div>
+          <div><small>[[Arms::手臂]]</small><b>[[2 × SO-101, 6-DoF::2 × SO-101，六軸]]</b></div>
           <div><small>[[End effectors::末端執行器]]</small><b>[[Parallel grippers::平行夾爪]]</b></div>
           <div><small>[[Arm sensing::手臂感測]]</small><b>[[Wrist cameras::腕部相機]]</b></div>
           <div><small>[[Mobile base::移動底盤]]</small><b>TurtleBot 4 (iRobot Create 3)</b></div>
@@ -350,7 +347,7 @@
       <div class="grid g3" style="margin-bottom:32px">
         <div class="card reveal"><div class="icon">{{icon:table}}</div><h3>[[Tables::桌子]]</h3><p>[[Each table switches to a Moxboda, 30 cm high with 70 cm diameter.::每張桌子改為 Moxboda 圓桌，高 30 cm、直徑 70 cm。]]</p></div>
         <div class="card reveal"><div class="icon">{{icon:arrows}}</div><h3>[[Aisles::走道]]</h3><p>[[All aisles shrink from 150 cm to 100 cm.::所有走道由 150 cm 縮小為 100 cm。]]</p></div>
-        <div class="card reveal"><div class="icon">{{icon:bot}}</div><h3>[[Robot::機器人]]</h3><p>[[The robot switches to the low-cost dual SO-101 platform.::機器人改為低成本的雙 SO-101 平台。]]</p></div>
+        <div class="card reveal"><div class="icon">{{icon:bot}}</div><h3>[[Robot::機器人]]</h3><p>[[Two SO-101 arms share a compact mobile base.::兩支 SO-101 機械手臂安裝在同一台小型移動底盤上。]]</p></div>
       </div>
       <div class="grid g2 reveal" style="margin-bottom:20px">
         <figure class="fig"><img src="{{root}}img/arena-wide.jpg" alt="[[Arena overview::場地全景]]" loading="lazy" /><figcaption>[[Arena overview::場地全景]]</figcaption></figure>
@@ -387,7 +384,7 @@
       </div>
       <div class="pillars reveal">
         <div class="card"><div class="icon">{{icon:book}}</div><h3>[[Learning::學習]]</h3><ul><li>[[DLI workshops and self-paced training::DLI 工作坊與自學課程]]</li><li>GitHub</li><li>[[Docs::文件]]</li></ul></div>
-        <div class="card"><div class="icon">{{icon:monitor}}</div><h3>[[Simulation::模擬]]</h3><ul><li>[[Tasks: Cable Routing, Thermal Pad Pick-and-Place, Service Robot Challenge::任務：線纜佈線、導熱墊取放、服務機器人挑戰]]</li><li>[[Engine: Isaac Sim::引擎：Isaac Sim]]</li></ul></div>
+        <div class="card"><div class="icon">{{icon:monitor}}</div><h3>[[Simulation::模擬]]</h3><ul><li>[[Tasks: Cable Routing, Thermal Pad Pick-and-Place, Service Robot Challenge::任務：線纜佈線、散熱墊取放、服務型機器人挑戰]]</li><li>[[Engine: Isaac Sim::引擎：Isaac Sim]]</li></ul></div>
         <div class="card"><div class="icon">{{icon:cpu}}</div><h3>[[Computing resources::算力資源]]</h3><ul><li>RTX 5080</li><li>RTX / DGX Spark</li><li>[[DLI for learning::DLI 學習]]</li><li>Brev</li><li>[[Jetson AGX Orin (TBC)::Jetson AGX Orin（待確認）]]</li></ul></div>
         <div class="card"><div class="icon">{{icon:pin}}</div><h3>[[Real-robot validation::實機驗證]]</h3><ul><li>[[Top 15 teams::前 15 隊]]</li><li>[[Designated venues::指定場地]]</li><li>[[Final in Taipei::台北決賽]]</li></ul></div>
         <div class="card"><div class="icon">{{icon:trophy}}</div><h3>[[Finals &amp; results::決賽與結果]]</h3><ul><li>[[Leaderboard::排行榜]]</li><li>[[Real finals::實機決賽]]</li><li>[[Workshop::工作坊]]</li><li>[[Awards::頒獎]]</li><li>[[Benchmark report::Benchmark 報告]]</li></ul></div>
@@ -401,15 +398,16 @@
       <div class="section-head reveal">
         <div class="kicker">[[Eligibility::參賽資格]]</div>
         <h2>[[Who can join::誰可以參加]]</h2>
-        <p>[[Open to university students in Taiwan of any background.::參賽者不限定背景。]]</p>
+        <p>[[Open to university students in Taiwan from all fields of study.::台灣大專校院在校學生皆可參加，不限科系。]]</p>
       </div>
       <div class="grid g2" style="margin-bottom:20px">
         <div class="card reveal">
           <div class="icon">{{icon:users}}</div>
           <h3>[[Team requirements::組隊規定]]</h3>
           <ul>
-            <li>[[At least 2 currently enrolled university students per team, supervised by a university advisor or a PhD holder in a related field.::每隊須有至少兩位在校大專校院學生，並由一位大專學校指導老師或具博士學位之相關領域人士指導。]]</li>
+            <li>[[Each team must include at least two currently enrolled university students and have one university advisor or a PhD holder in a related field as its advisor.::每隊須有至少兩位在校大專校院學生，並由一位大專學校指導老師或具博士學位之相關領域人士指導。]]</li>
             <li>[[Up to 6 members per team (advisor not included).::每隊人數上限六人（不包含指導老師）。]]</li>
+            <li>[[Each advisor may supervise up to two teams.::每位指導老師最多可以指導兩個團隊。]]</li>
             <li>[[Cross-school teams are allowed. No entry fee.::可以跨校組隊，無報名費。]]</li>
             <li>[[Teams must complete the designated basic courses.::隊伍須完成指定的基礎課程。]]</li>
           </ul>
@@ -418,7 +416,7 @@
           <div class="icon">{{icon:check}}</div>
           <h3>[[Good to know::其他說明]]</h3>
           <ul>
-            <li>[[No robot needed to register or compete.::報名及競賽過程無須自備實體機器人。]]</li>
+            <li>[[Teams do not need to bring their own robot to register or compete.::報名及競賽過程無須自備實體機器人。]]</li>
             <li>[[A team may enter several tracks.::每隊可參加多個賽道。]]</li>
             <li>[[Full autonomy only in every track: no teleoperation.::所有賽道皆僅限全自主運作，不可人工遙控操作。]]</li>
             <li>[[The organizers reserve the final right to review and accept registrations.::主辦單位保有報名資格審核及接受與否之最終決定權。]]</li>
@@ -437,8 +435,8 @@
     <div class="container">
       <div class="section-head reveal">
         <div class="kicker">[[Course requirement::指定課程完課門檻]]</div>
-        <h2>[[Six designated NVIDIA DLI courses::六門指定 NVIDIA DLI 課程]]</h2>
-        <p>[[Six designated NVIDIA DLI courses, to be completed by Feb 28, 2027.::共六門指定的 NVIDIA DLI 課程，須於 2027/2/28 前完課。]]</p>
+        <h2>[[NVIDIA DLI courses and certification::NVIDIA DLI 指定課程與認證]]</h2>
+        <p>[[Complete the six designated courses by <strong>Feb 28, 2027</strong>. Earn the OpenUSD Foundations certification (NCA-OFW) by <strong>Mar 13, 2027</strong>, the simulation submission deadline.::請於 <strong>2027/2/28</strong> 前完成六門指定課程，並於模擬賽交件截止日 <strong>2027/3/13</strong> 前取得 OpenUSD Foundations 認證（NCA-OFW）。]]</p>
       </div>
       <div class="card reveal" style="margin-bottom:20px">
         <h3>[[Designated courses::指定課程]]</h3>
@@ -456,18 +454,18 @@
           <h3>[[Teams of fewer than 5::未滿五人的隊伍]]</h3>
           <ul>
             <li>[[At least 2 members complete each course::每門至少兩位成員完課]]</li>
-            <li>[[1 member earns the OpenUSD Foundations certification (NCA-OFW)::一位學員取得 OpenUSD Foundations 認證（NCA-OFW）]]</li>
+            <li>[[At least 1 member earns the certification::至少一位成員取得認證]]</li>
           </ul>
         </div>
         <div class="card reveal">
           <h3>[[Teams of 5 or more::五人（含）以上的隊伍]]</h3>
           <ul>
             <li>[[At least 3 members complete each course::每門至少三位成員完課]]</li>
-            <li>[[2 members earn the OpenUSD Foundations certification (NCA-OFW)::二位學員取得 OpenUSD Foundations 認證（NCA-OFW）]]</li>
+            <li>[[At least 2 members earn the certification::至少兩位成員取得認證]]</li>
           </ul>
         </div>
       </div>
-      <p class="reveal" style="color:var(--text-mid)">[[Teams that complete the courses get sponsored GPU compute. Registered teams get a promo code to take paid online courses for free and priority for in-person technical workshops. In-person sessions follow the class announcements; how to apply for compute and the available quota will be announced. See <a href="resources.html">Learning &amp; Compute</a>.::完成課程團隊可以取得活動贊助 GPU 算力。報名隊伍將取得優惠碼，可免費修習付費線上課程及優先參加實體技術實作工作坊。實體講師授課場次依開班公告辦理；比賽贊助算力的申請方式與可用額度另行公告。詳見<a href="resources.html">學習與算力</a>。]]</p>
+      <p class="reveal" style="color:var(--text-mid)">[[Registered teams receive a promo code for free online courses and priority access to in-person workshops and NVIDIA certification exams. Teams that meet the course requirements qualify for sponsored GPU compute. The organizers will announce workshop dates, how to submit proof of completion and how to apply for compute. See <a href="resources.html">Learning &amp; Compute</a>.::報名隊伍可使用優惠碼免費修習線上課程，並優先參加實體工作坊及 NVIDIA 證照考試。達到完課門檻的隊伍可取得贊助 GPU 算力。實體課程場次、完課證明繳交方式與算力申請辦法另行公告。詳見<a href="resources.html">學習與算力</a>。]]</p>
     </div>
   </section>
 
@@ -539,11 +537,11 @@
         <h2>[[What you can win::獎品內容]]</h2>
       </div>
       <div class="grid g3" style="margin-bottom:20px">
-        <div class="card reveal" style="text-align:center"><div class="icon" style="margin-inline:auto">{{icon:trophy}}</div><h3>[[Cash prizes::現金獎金]]</h3></div>
-        <div class="card reveal" style="text-align:center"><div class="icon" style="margin-inline:auto">{{icon:monitor}}</div><h3>[[RTX Spark laptop::RTX Spark 筆電]]</h3><p>[[Worth NT$150,000+::價值 15 萬元以上]]</p></div>
-        <div class="card reveal" style="text-align:center"><div class="icon" style="margin-inline:auto">{{icon:cpu}}</div><h3>[[GeForce RTX graphics cards::GeForce RTX 顯示卡]]</h3></div>
+        <div class="card reveal" style="text-align:center"><div class="icon" style="margin-inline:auto">{{icon:trophy}}</div><h3>[[Cash prizes::現金獎金]]</h3><p>[[Over NT$200,000 in total::總額超過新台幣 20 萬元]]</p></div>
+        <div class="card reveal" style="text-align:center"><div class="icon" style="margin-inline:auto">{{icon:monitor}}</div><h3>[[RTX Spark laptop and AI PCs::RTX Spark 筆電與 AI 電腦]]</h3><p>[[Laptop valued at NT$150,000 or more::筆電價值新台幣 15 萬元以上]]</p></div>
+        <div class="card reveal" style="text-align:center"><div class="icon" style="margin-inline:auto">{{icon:cpu}}</div><h3>[[GeForce RTX graphics cards::GeForce RTX 顯示卡]]</h3><p>[[For AI and simulation workloads::用於高效能 AI 與模擬運算]]</p></div>
       </div>
-      <p class="reveal" style="color:var(--text-mid)">[[Awards and prize allocation will be announced on this website.::獎項與獎品分配將另行公告於本網站。]] <a href="results.html">[[Final results →::決賽結果 →]]</a></p>
+      <p class="reveal" style="color:var(--text-mid)">[[The organizers will announce the final prize specifications, quantities and allocation.::實際獎品規格、各獎項名額與分配方式將另行公告。]] <a href="results.html">[[Final results →::決賽結果 →]]</a></p>
     </div>
   </section>
 

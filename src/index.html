@@ -2,15 +2,13 @@
   <header class="hero">
     <div class="hero-bg" style="background-image:url({{root}}img/hero.jpg)"></div>
     <div class="container">
-      <span class="eyebrow">[[Dual SO-101 · Embodied Bimanual Manipulation::雙 SO-101 · 具身雙臂操作]]</span>
-      <h1>[[EBiM-SN 2026: <span class="grad">Low-Cost Bimanual Robots, Real-World Tasks</span>::<span class="kw">EBiM-SN 2026：</span><span class="grad kw">低成本雙臂機器人，</span><span class="grad kw">挑戰真實任務</span>]]</h1>
-      <p class="subtitle">[[A robot competition for university students in Taiwan. Teams train a mobile bimanual robot to complete tasks on its own:
-        first in simulation, then on a real robot. The top 15 teams get a real robot and compete in the final in Taipei in late May 2027.::為台灣大專院校學生舉辦的機器人競賽。參賽隊伍要訓練一台雙臂移動機器人自主完成操作任務：
-        先在模擬環境中進行，再到實體機器人上驗證。表現最佳的 15 支隊伍將取得實體機器人，並於 2027 年 5 月底在台北參加實機決賽。]]</p>
+      <span class="eyebrow">[[University teams in Taiwan::台灣大專院校機器人競賽]]</span>
+      <h1>EBiM-SN 2027 <span class="grad"><span class="kw">[[Compact Dual-Arm Mobile Robot,::小型雙臂移動機器人，]]</span>[[ ::]]<span class="kw">[[Real-World Tasks::挑戰真實任務]]</span></span></h1>
+      <p class="subtitle">[[Train a robot with two SO-101 arms in NVIDIA Isaac Lab. The top 15 teams will compete in Taipei in late May 2027 using robots provided by the organizers.::在 NVIDIA Isaac Lab 訓練搭載兩支 SO-101 機械手臂的移動機器人。晉級的 15 隊將使用主辦單位提供的機器人，於 2027 年 5 月底在台北參加實機決賽。]]</p>
       <div class="hero-meta">
-        <span>[[Registration opens Dec 1, 2026::2026/12/1 開放報名]]</span>
-        <span>[[Registration deadline Dec 31, 2026::2026/12/31 報名截止]]</span>
-        <span>[[Real-robot final · Late May 2027 · Taipei::實機決賽 · 2027 年 5 月底 · 台北]]</span>
+        <span>[[Registration Dec 1–31, 2026::報名期間 2026/12/1–12/31]]</span>
+        <span>[[No entry fee::免報名費]]</span>
+        <span>[[No robot required::無須自備機器人]]</span>
       </div>
       <div class="btn-row">
         <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSem-YT2w8azXeOMeV2HodeXUucm6FGNrucRZqqLgX75U6WFmA/viewform" target="_blank" rel="noopener">[[Register now →::立即報名 →]]</a>
@@ -28,8 +26,9 @@
           <h2>{{icon:send}} [[Latest news::最新消息]]</h2>
         </div>
         <ul class="news-list">
+          <li><time datetime="2026-12-18">2026/12/18</time><span class="news-tag">[[Update::更新]]</span><span>[[Each advisor may supervise up to two teams. See the updated <a href="competition.html#participation">team requirements</a>, <a href="rulebook.html#overview">ranking rules</a> and <a href="competition.html#awards">prizes</a>.::每位指導老師最多可以指導兩個團隊。請查看最新<a href="competition.html#participation">組隊規定</a>、<a href="rulebook.html#overview">排名方式</a>與<a href="competition.html#awards">競賽獎項</a>。]]</span></li>
           <li><time datetime="2026-11-30">2026/11/30</time><span class="news-tag">[[Rules::簡章]]</span><span>[[Competition rules published: eligibility, schedule, course requirements, tracks and prizes. Registration opens Dec 1 and closes Dec 31, 2026. <a href="competition.html#participation">Read the rules</a> · <a href="https://docs.google.com/forms/d/e/1FAIpQLSem-YT2w8azXeOMeV2HodeXUucm6FGNrucRZqqLgX75U6WFmA/viewform" target="_blank" rel="noopener">Registration form ↗</a>::競賽簡章公布：參賽資格、賽程、指定課程、賽道與獎品。2026/12/1 開放報名，12/31 截止。<a href="competition.html#participation">查看簡章</a> · <a href="https://docs.google.com/forms/d/e/1FAIpQLSem-YT2w8azXeOMeV2HodeXUucm6FGNrucRZqqLgX75U6WFmA/viewform" target="_blank" rel="noopener">報名表 ↗</a>]]</span></li>
-          <li><time datetime="2026-11-13">2026/11/13</time><span class="news-tag">[[Website::網站]]</span><span>[[The EBiM-SN 2026 website is online. Full details will be released with the official announcement on Nov 20, 2026.::EBiM-SN 2026 競賽網站上線。完整競賽資訊將於 2026/11/20 正式公告。]]</span></li>
+          <li><time datetime="2026-11-13">2026/11/13</time><span class="news-tag">[[Website::網站]]</span><span>[[The EBiM-SN 2027 website is online.::EBiM-SN 2027 競賽網站上線。]]</span></li>
           <li class="news-more"><span>[[More announcements will be posted here.::後續公告將陸續發布於此。]]</span></li>
         </ul>
       </div>
@@ -42,11 +41,7 @@
       <div class="section-head reveal">
         <div class="kicker">[[Overview::競賽概覽]]</div>
         <h2>[[Three stages, from courses to the real-robot final::三個階段，從課程到實機決賽]]</h2>
-        <p>[[Teams first complete the designated courses, then compete in an online simulation pre-selection.
-          The 15 advancing teams deploy their control policies on a real robot with two SO-101 arms and a mobile base.
-          Only full autonomy counts: no teleoperation. Each of the three tracks is scored and ranked separately.::參賽隊伍先修習指定課程，再參加線上模擬初選。
-          晉級的 15 支隊伍將把控制策略部署到具備兩支 SO-101 機械手臂及移動底盤的機器人，在實體場地接受評測。
-          正式評測全程採 AI 操作，禁止人工遙控；三項賽道各自記分及排名。]]</p>
+        <p>[[Teams complete the designated courses and enter the online simulation round. The top 15 teams then fine-tune their policies on the competition robots for sim-to-real transfer. All three tracks require fully autonomous operation. Teleoperation is prohibited.::隊伍完成指定課程後參加線上模擬初選，晉級的 15 隊再以競賽用實體機器人進行 Sim2Real 模型調整。三個賽道全程採 AI 自主操作，禁止人工遙控。]]</p>
       </div>
       <div class="grid g3">
         <div class="card stage-card reveal">
@@ -65,7 +60,7 @@
           <div class="stage-label">[[Stage 2 · Online simulation pre-selection::第二階段 · 線上模擬初選]]</div>
           <div class="when">[[Feb – Mar 2027::2027/02 – 03]]</div>
           <ul>
-            <li>[[Earn the OpenUSD Foundations certification (NCA-OFW)::取得 OpenUSD Foundations 認證（NCA-OFW）]]</li>
+            <li>[[Earn OpenUSD Foundations certification (NCA-OFW) by Mar 13::3/13 前取得 OpenUSD Foundations 認證（NCA-OFW）]]</li>
             <li>[[Develop and test an autonomous policy in Isaac Lab; submit by Mar 13::在 Isaac Lab 開發並測試自主控制策略，3/13 前交件]]</li>
             <li>[[Top 9 teams advance (announced Mar 19)::前 9 隊晉級（3/19 公布）]]</li>
             <li>[[6 more teams through a repechage / wildcard round (Apr 14)::另有 6 隊經敗部復活暨外卡賽晉級（4/14 公布）]]</li>
@@ -79,7 +74,7 @@
             <li>[[Test the bimanual robot at designated venues::在指定場地測試雙臂機器人]]</li>
             <li>[[Final policy submission: May 18, 2027::最終版控制策略：2027/5/18 交件]]</li>
             <li>[[Real-robot final in Taipei, late May 2027::2027 年 5 月底於台北舉行實機決賽]]</li>
-            <li>[[Prizes include cash, an RTX Spark laptop and GeForce RTX graphics cards::獎品包含現金、RTX Spark 筆電與 GeForce RTX 顯示卡]]</li>
+            <li>[[<a href="competition.html#awards">Prizes</a> include over NT$200,000 in cash, an RTX Spark laptop, AI PCs and GeForce RTX graphics cards::<a href="competition.html#awards">獎項</a>包含總額超過新台幣 20 萬元的現金獎金、RTX Spark 筆電、AI 電腦與 GeForce RTX 顯示卡]]</li>
           </ul>
         </div>
       </div>
@@ -97,11 +92,11 @@
         <div class="card reveal">
           <div class="icon">{{icon:trophy}}</div>
           <h3>[[The EBiM-SN Competition::EBiM-SN 競賽]]</h3>
-          <p>[[Form a team of 2–6 students and take a policy from Isaac Sim to a real dual SO-101 robot. No entry fee.::2 至 6 位學生組隊參賽，把策略從 Isaac Sim 帶到真實的雙 SO-101 機器人上。免報名費。]]</p>
+          <p>[[Form a team of 2–6 students with one advisor. Students from all fields of study are welcome.::由 2 至 6 位在校大專校院學生與一位指導老師組隊，不限科系。]]</p>
           <ul style="margin-bottom:20px">
-            <li>[[3 tracks, ranked separately::3 個賽道，分開排名]]</li>
+            <li>[[Individual track rankings and an overall ranking::各賽道排名與總排名]]</li>
             <li>[[Cross-school teams welcome::可跨校組隊]]</li>
-            <li>[[Standardized low-cost hardware::標準化的低成本硬體]]</li>
+            <li>[[Organizers provide robots for the 15 finalist teams::主辦單位提供實體機器人供決賽 15 隊使用]]</li>
             <li>[[Open leaderboard::公開排行榜]]</li>
           </ul>
           <a class="btn btn-outline" href="competition.html">[[Enter Competition →::了解競賽 →]]</a>
@@ -129,10 +124,10 @@
         <h2>[[What EBiM-SN measures::EBiM-SN 要評測什麼]]</h2>
       </div>
       <div class="grid g4">
-        <div class="card reveal"><div class="icon">{{icon:repeat}}</div><h3>[[Sim-to-Real Transfer::模擬到實機]]</h3><p>[[Isaac Sim pre-selection, then the same tasks and scoring on the real robot.::先以 Isaac Sim 初選，再以相同任務與計分在實機上評測。]]</p></div>
-        <div class="card reveal"><div class="icon">{{icon:arm}}</div><h3>[[Deformable &amp; Precision Manipulation::可變形物體與精密操作]]</h3><p>[[Cable routing and thermal pad placement from industrial manufacturing.::來自工業製造的線纜佈線與導熱墊放置。]]</p></div>
+        <div class="card reveal"><div class="icon">{{icon:repeat}}</div><h3>[[Sim-to-Real Transfer::模擬到實機]]</h3><p>[[Develop a policy in Isaac Lab and test it on the real robot under the same scoring rules.::在 Isaac Lab 開發控制策略，再依相同計分規則進行實機評測。]]</p></div>
+        <div class="card reveal"><div class="icon">{{icon:arm}}</div><h3>[[Deformable &amp; Precision Manipulation::可變形物體與精密操作]]</h3><p>[[Cable routing and thermal pad placement from industrial manufacturing.::來自工業製造的線纜佈線與散熱墊放置。]]</p></div>
         <div class="card reveal"><div class="icon">{{icon:layers}}</div><h3>[[Long-Horizon Mobile Manipulation::長程移動操作]]</h3><p>[[A full service cycle across kitchen, dining and garbage collection areas.::橫跨廚房、用餐與垃圾回收區的完整服務流程。]]</p></div>
-        <div class="card reveal"><div class="icon">{{icon:users}}</div><h3>[[Accessible Hardware::人人可及的硬體]]</h3><p>[[Open-source, low-cost hardware and software lower the barrier for university teams.::開源低成本的軟硬體，降低大學團隊的參賽門檻。]]</p></div>
+        <div class="card reveal"><div class="icon">{{icon:users}}</div><h3>[[Dual-Arm Coordination::雙臂協作]]</h3><p>[[Coordinate two SO-101 arms to handle cables, thermal pads and tableware.::協調兩支 SO-101 機械手臂，操作線纜、散熱墊與餐具。]]</p></div>
       </div>
     </div>
   </section>
@@ -161,29 +156,29 @@
       <div class="section-head reveal">
         <div class="kicker">[[Tracks::賽道]]</div>
         <h2>[[Three industrial and service scenarios::三個工業與服務情境]]</h2>
-        <p>[[Each track is ranked separately. Only full autonomy is evaluated: no teleoperation.::每個賽道分開排名。只評全自主運作，不可遙控操作。]]</p>
+        <p>[[Each track is scored and ranked separately. Cumulative scores across all three tracks determine the overall ranking.::三個賽道各自計分及排名，總排名依三個賽道的累積成績決定。]]</p>
       </div>
       <div class="grid g3">
         <a class="card track-card reveal" href="competition.html#track1" style="color:inherit;text-decoration:none">
-          <div class="track-img"><img src="{{root}}img/track1-cable-routing.jpg" alt="[[Dual SO-101 robot routing a cable through fixtures::雙 SO-101 機器人將線纜穿過夾具]]" loading="lazy" /></div>
+          <div class="track-img"><img src="{{root}}img/track1-cable-routing.jpg?v=2" width="1280" height="720" alt="[[Dual-arm robot guiding a red cable through fixtures on a board::雙臂機器人將紅色線纜穿過板上的夾具]]" loading="lazy" /></div>
           <div class="track-no">[[Track 1 · Deformable Object Manipulation::Track 1 · 可變形物件操作]]</div>
           <h3>[[Cable Routing::線纜佈線]]</h3>
-          <p>[[Route the cable through fixtures in the given configuration, sequence and direction.::依指定的夾具配置、順序與方向完成線纜佈線。]]</p>
-          <div class="metric">[[Primary::主要指標]][[: ::：]]<code>[[Completion rate::完成率]]</code> · [[Tie-break: time::同分比：時間]]</div>
+          <p>[[Route and secure the cable on a 20 × 20 cm board, following the specified fixture order and direction.::在 20 × 20 公分的板上，依指定順序與方向將線纜穿過夾具並固定。]]</p>
+          <div class="metric">[[Primary::主要指標]][[: ::：]]<code>[[Completion rate::完成率]]</code><br />[[Ties go to the faster team.::同分時比較完成時間。]]</div>
         </a>
         <a class="card track-card reveal" href="competition.html#track2" style="color:inherit;text-decoration:none">
-          <div class="track-img"><img src="{{root}}img/track2-thermal-pad.jpg" alt="[[Robot placing a thermal pad on memory modules::機器人將導熱墊放到記憶體模組上]]" loading="lazy" /></div>
+          <div class="track-img"><img src="{{root}}img/track2-thermal-pad.jpg?v=2" width="1280" height="720" alt="[[Robot positioning a thermal pad over a memory module::機器人將散熱墊對準記憶體模組]]" loading="lazy" /></div>
           <div class="track-no">[[Track 2 · High-Precision Placement::Track 2 · 高精度放置]]</div>
-          <h3>[[Thermal Pad Pick-and-Place::導熱墊取放]]</h3>
-          <p>[[Pick a thermal pad and place it on a randomly assigned target with the correct orientation.::夾取導熱墊，以正確方向放到隨機指定的目標上。]]</p>
-          <div class="metric">[[Score::分數]][[: ::：]]<code>P × O × IoU</code> · [[Tie-break: raw IoU, then time::同分比：原始 IoU → 時間]]</div>
+          <h3>[[Thermal Pad Pick-and-Place::散熱墊取放]]</h3>
+          <p>[[Identify the randomly assigned target among three memory modules and place the thermal pad in the correct orientation.::從三條記憶體模組中找出隨機指定的目標，依正確方向貼合散熱墊。]]</p>
+          <div class="metric">[[Score::分數]][[: ::：]]<code>P × O × IoU</code><br />[[Ties use raw IoU, then time.::同分時先比原始 IoU，再比完成時間。]]</div>
         </a>
         <a class="card track-card reveal" href="competition.html#track3" style="color:inherit;text-decoration:none">
-          <div class="track-img"><img src="{{root}}img/track3-service.jpg" alt="[[Robot setting a table with cup and bowl of coffee beans::機器人以杯子與咖啡豆碗布置餐桌]]" loading="lazy" /></div>
+          <div class="track-img"><img src="{{root}}img/track3-stage1.jpg?v=2" width="1280" height="720" alt="[[Dual-arm mobile robot placing a cup beside a plate and bowl::雙臂移動機器人將杯子擺在盤子與碗旁]]" loading="lazy" /></div>
           <div class="track-no">[[Track 3 · Long-Horizon Embodied Manipulation::Track 3 · 長程具身操作]]</div>
-          <h3>[[Service Robot Challenge::服務機器人挑戰]]</h3>
-          <p>[[Full service cycle: table setup → bean recovery → cleanup.::完整服務流程：布置餐桌 → 回收咖啡豆 → 清理。]]</p>
-          <div class="metric">[[Score::分數]][[: ::：]]<code>[[max 10 pts::滿分 10 分]]</code> · [[Stage → score → time::階段 → 分數 → 時間]]</div>
+          <h3>[[Service Robot Challenge::服務型機器人挑戰]]</h3>
+          <p>[[Navigate to the assigned table, set it, recover the coffee beans and return the tableware.::移動至指定餐桌，布置餐具、回收咖啡豆，再將餐具歸還。]]</p>
+          <div class="metric">[[Score::分數]][[: ::：]]<code>[[max 10 pts::滿分 10 分]]</code><br />[[Highest stage → score → time::完成的最高階段 → 總分 → 時間]]</div>
         </a>
       </div>
     </div>
@@ -196,18 +191,18 @@
         <div class="reveal">
           <div class="section-head" style="margin-bottom:20px">
             <div class="kicker">[[Platform::競賽平台]]</div>
-            <h2>[[Two <span style="white-space:nowrap">SO-ARM101</span> arms on a TurtleBot 4::TurtleBot 4 搭載兩支 <span style="white-space:nowrap">SO-ARM101</span>]]</h2>
-            <p>[[A low-cost mobile bimanual robot. Open-source hardware and software lower the barrier for university teams.::低成本的移動式雙臂機器人。開源軟硬體降低大學團隊的參賽門檻。]]</p>
+            <h2>[[Two <span style="white-space:nowrap">SO-101</span> arms on a TurtleBot 4::TurtleBot 4 搭載兩支 <span style="white-space:nowrap">SO-101</span>]]</h2>
+            <p>[[The compact dual-arm mobile robot uses open-source hardware and software.::這款小型雙臂移動機器人採用開源軟硬體。]]</p>
           </div>
           <ul style="color:var(--text-mid);padding-left:18px;margin:0 0 24px">
-            <li><b>[[Manipulation::操作]][[: ::：]]</b>[[two SO-ARM101 6-DoF arms with parallel grippers and wrist cameras::兩支 SO-ARM101 六軸手臂，配平行夾爪與腕部相機]]</li>
+            <li><b>[[Manipulation::操作]][[: ::：]]</b>[[two SO-101 6-DoF arms with parallel grippers and wrist cameras::兩支 SO-101 六軸手臂，配平行夾爪與腕部相機]]</li>
             <li><b>[[Mobile base::移動底盤]][[: ::：]]</b>[[TurtleBot 4 (iRobot Create 3) with OAK-D camera and lidar::TurtleBot 4（iRobot Create 3），配 OAK-D 相機與光達]]</li>
             <li><b>[[Compact footprint::精簡體積]][[: ::：]]</b>[[suits the 100 cm aisles and 30 cm tables of the arena::適合場地的 100 cm 走道與 30 cm 桌面]]</li>
           </ul>
           <a class="btn btn-outline" href="competition.html#platform">[[Full platform specs →::完整平台規格 →]]</a>
         </div>
         <figure class="fig reveal">
-          <img src="{{root}}img/platform.jpg" alt="[[Dual SO-ARM101 arms mounted on a TurtleBot 4: prototype and render::TurtleBot 4 搭載雙 SO-ARM101 手臂：實體原型與設計渲染]]" loading="lazy" />
+          <img src="{{root}}img/platform.jpg" alt="[[Dual SO-101 arms mounted on a TurtleBot 4: prototype and render::TurtleBot 4 搭載雙 SO-101 手臂：實體原型與設計渲染]]" loading="lazy" />
           <figcaption>[[Prototype (left) and design render (right)::實體原型（左）與設計渲染（右）]]</figcaption>
         </figure>
       </div>
@@ -242,7 +237,7 @@
     <div class="container">
       <div class="section-head reveal">
         <div class="kicker">[[Organized by::辦理單位]]</div>
-        <h2>[[Organizers, co-organizer &amp; sponsors::主辦、協辦與贊助單位]]</h2>
+        <h2>[[Organizers &amp; sponsors::主辦、協辦、執行與贊助單位]]</h2>
       </div>
       <h3 class="units-label reveal">[[Organizers::主辦單位]]</h3>
       <div class="org-grid reveal">
@@ -254,12 +249,12 @@
       </div>
       <div class="sponsor-row reveal">
         <div>
-          <h3 class="units-label">[[Co-organizer::協辦單位]]</h3>
+          <h3 class="units-label">[[Technical co-organizer::技術協辦單位]]</h3>
           <div class="org-card sponsor"><div class="org-logo"><img src="{{root}}img/logos/nvidia.png" alt="NVIDIA" loading="lazy" /></div><span class="org-person">[[Compute, learning content and arms::算力、學習內容與機械臂]]</span></div>
         </div>
         <div>
           <h3 class="units-label">[[Executed by::執行單位]]</h3>
-          <div class="org-card sponsor"><div class="org-logo org-name">PTWA</div><span class="org-person">[[Competition operations::愛自造者學習協會]]</span></div>
+          <div class="org-card sponsor"><div class="org-logo org-name">PTWA</div><span class="org-person">[[Competition operations::中華民國愛自造者學習協會]]</span></div>
         </div>
       </div>
       <h3 class="units-label reveal" style="margin-top:32px">[[Sponsors::贊助單位]]</h3>
@@ -290,7 +285,7 @@
   <section style="padding-top:0">
     <div class="container">
       <div class="cta reveal">
-        <h2>[[Ready to build a bimanual robot policy?::準備好打造雙臂機器人策略了嗎？]]</h2>
+        <h2>[[Ready to enter EBiM-SN 2027?::準備好參加 EBiM-SN 2027 了嗎？]]</h2>
         <p>[[Open to university students in Taiwan, no entry fee. Form a team of 2–6, complete the designated courses, and take your policy from simulation to a real robot. Registration closes Dec 31, 2026.::開放台灣大專院校學生參加，免報名費。2 至 6 人組隊、完成指定課程，把你的策略從模擬帶到真實機器人上。報名截止 2026/12/31。]]</p>
         <div class="btn-row">
           <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSem-YT2w8azXeOMeV2HodeXUucm6FGNrucRZqqLgX75U6WFmA/viewform" target="_blank" rel="noopener">[[Register now →::立即報名 →]]</a>

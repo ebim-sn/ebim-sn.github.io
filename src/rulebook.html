@@ -6,8 +6,8 @@
       <div class="toc">
         <a href="#overview">[[1. Overview::1. 競賽概覽]]</a>
         <a href="#track1">[[Track 1 · Cable Routing::Track 1 · 線纜佈線]]</a>
-        <a href="#track2">[[Track 2 · Thermal Pad::Track 2 · 導熱墊取放]]</a>
-        <a href="#track3">[[Track 3 · Service Robot::Track 3 · 服務機器人]]</a>
+        <a href="#track2">[[Track 2 · Thermal Pad::Track 2 · 散熱墊取放]]</a>
+        <a href="#track3">[[Track 3 · Service Robot::Track 3 · 服務型機器人]]</a>
         <a href="#general">[[General rules::一般規定]]</a>
       </div>
     </div>
@@ -17,16 +17,16 @@
     <div class="container" style="max-width:900px">
       <div class="section-head reveal">
         <div class="kicker">[[1. Competition overview::1. 競賽概覽]]</div>
-        <h2>[[Three independent tracks::三個獨立賽道]]</h2>
-        <p>[[This benchmark evaluates autonomous robotic systems across three independent tracks. Each track is ranked separately and no overall ranking is computed. Only full autonomy is evaluated in every track: no teleoperation.::本競賽在三個獨立賽道上評測自主機器人系統。各賽道分開排名，不計算總排名。所有賽道皆僅評測全自主運作，不可人工遙控操作。]]</p>
+        <h2>[[Track and overall rankings::賽道排名與總排名]]</h2>
+        <p>[[Each track is scored and ranked separately. Cumulative scores across all three tracks in the real-robot final determine the overall ranking. All tasks require fully autonomous operation. Teleoperation is prohibited.::三個賽道各自計分及排名，決賽總排名依三個賽道的實機累積成績決定。所有任務全程採 AI 自主操作，禁止人工遙控。]]</p>
       </div>
       <div class="table-wrap reveal">
         <table>
           <thead><tr><th>[[Track::賽道]]</th><th>[[Name::名稱]]</th><th>[[Primary capability::主要能力]]</th></tr></thead>
           <tbody>
             <tr><td>Track 1</td><td><a href="#track1">[[Cable Routing::線纜佈線]]</a></td><td>[[Deformable Object Manipulation::可變形物件操作]]</td></tr>
-            <tr><td>Track 2</td><td><a href="#track2">[[Thermal Pad Pick-and-Place::導熱墊取放]]</a></td><td>[[Precision Placement::高精度放置]]</td></tr>
-            <tr><td>Track 3</td><td><a href="#track3">[[Service Robot Challenge::服務機器人挑戰]]</a></td><td>[[Long-Horizon Embodied Manipulation::長程具身操作]]</td></tr>
+            <tr><td>Track 2</td><td><a href="#track2">[[Thermal Pad Pick-and-Place::散熱墊取放]]</a></td><td>[[Precision Placement::高精度放置]]</td></tr>
+            <tr><td>Track 3</td><td><a href="#track3">[[Service Robot Challenge::服務型機器人挑戰]]</a></td><td>[[Long-Horizon Embodied Manipulation::長程具身操作]]</td></tr>
           </tbody>
         </table>
       </div>
@@ -38,7 +38,7 @@
       <div class="section-head reveal">
         <div class="kicker">Track 1</div>
         <h2>[[Cable Routing::線纜佈線]]</h2>
-        <p>[[The robot must perform cable routing according to the provided routing configuration, fixture sequence and routing direction. Only full autonomy is evaluated.::機器人須依提供的佈線配置、夾具順序與佈線方向完成線纜佈線。僅評測全自主運作。]]</p>
+        <p>[[On a 20 × 20 cm board, the robot must route and secure the cable through the fixtures in the specified order and direction.::機器人須在 20 × 20 公分的板上，依指定順序與方向將線纜穿過夾具並固定。]]</p>
       </div>
       <div class="table-wrap reveal">
         <table>
@@ -48,7 +48,7 @@
             <tr><td>[[Primary metric::主要指標]]</td><td>[[Completion rate (%)::完成率（%）]]</td></tr>
             <tr><td>[[Tie-breaker::同分比較]]</td><td>[[Completion time::完成時間]]</td></tr>
             <tr><td>[[Completion formula::完成率公式]]</td><td>[[Correct prefix fixtures ÷ total fixtures × 100%::自起點起連續正確通過的夾具數 ÷ 夾具總數 × 100%]]</td></tr>
-            <tr><td>[[Rule::規則]]</td><td>[[Only continuous correct routing from the beginning is counted.::只計算自起點起連續正確的佈線。]]</td></tr>
+            <tr><td>[[Rule::規則]]</td><td>[[Routing must pass verification at the Y-shaped checkpoints. Only consecutive correct routing from the start counts.::佈線須在 Y 形檢查點通過驗證。只計算自起點起連續正確的部分。]]</td></tr>
           </tbody>
         </table>
       </div>
@@ -59,8 +59,8 @@
     <div class="container" style="max-width:900px">
       <div class="section-head reveal">
         <div class="kicker">Track 2</div>
-        <h2>[[Thermal Pad Pick-and-Place::導熱墊取放]]</h2>
-        <p>[[The robot must pick a thermal pad and place it on a randomly assigned target location while maintaining correct orientation.::機器人須夾取一片導熱墊，並以正確方向放到隨機指定的目標位置。]]</p>
+        <h2>[[Thermal Pad Pick-and-Place::散熱墊取放]]</h2>
+        <p>[[The robot must identify the randomly assigned target among three memory modules, pick up the thermal pad and place it on the target in the correct orientation.::機器人須從三條記憶體模組中找出隨機指定的目標，夾取散熱墊並依正確方向貼合至目標模組上。]]</p>
       </div>
       <div class="table-wrap reveal">
         <table>
@@ -84,8 +84,8 @@
     <div class="container" style="max-width:900px">
       <div class="section-head reveal">
         <div class="kicker">Track 3</div>
-        <h2>[[Service Robot Challenge::服務機器人挑戰]]</h2>
-        <p>[[The robot must complete a full service cycle: table setup, bean recovery and cleanup.::機器人須完成完整的服務流程：布置餐桌、回收咖啡豆與清理。]]</p>
+        <h2>[[Service Robot Challenge::服務型機器人挑戰]]</h2>
+        <p>[[The robot must navigate to the designated table, set it, recover the coffee beans and return the tableware.::機器人須移動至指定餐桌，布置餐具、回收咖啡豆，再將餐具歸還。]]</p>
       </div>
       <div class="table-wrap reveal" style="margin-bottom:40px">
         <table>

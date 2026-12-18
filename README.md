@@ -1,6 +1,6 @@
-# EBiM-SN 2026 Website
+# EBiM-SN 2027 Website
 
-Static bilingual website (English / 繁體中文) for **EBiM-SN 2026**, the Embodied Bimanual Manipulation Competition (dual SO-101 adaptation).
+Static bilingual website (English / 繁體中文) for **EBiM-SN 2027**, the Embodied Bimanual Manipulation Competition (dual SO-101 adaptation).
 
 Live: https://ebim-sn.github.io/ (繁中: `/zh-tw/`)
 
@@ -29,7 +29,7 @@ After changing `css/style.css` or `js/main.js`, bump `ASSET_VERSION` in `build.p
 | Page | Status |
 |---|---|
 | `index.html` | Home: overview, ways to engage, key themes, tracks, platform, dates |
-| `competition.html` | Content follows the PDF. Code, submission, eligibility and prize details are TBA |
+| `competition.html` | Eligibility, schedule, courses, tracks, scoring and prizes |
 | `resources.html` | DLI courses and compute per phase |
 | `faq.html` | FAQ |
 | `workshop.html`, `results.html`, `register.html`, `partners.html`, `openday.html`, `contact.html` | Placeholders, to be filled in later |
@@ -37,7 +37,7 @@ After changing `css/style.css` or `js/main.js`, bump `ASSET_VERSION` in `build.p
 ## TODO (waiting for information)
 
 - Contact form, community channels
-- Content follows "EBiM-SN Competition Introduction and Policies.pdf" (Nov 30, 2026) and the rulebook (now src/rulebook.html, transcribed from the organizers' Google Doc); submission format, venues and prize allocation are still TBA
+- Content follows the EBiM-SN 2027 recruitment announcement (v3.3) and the rulebook in `src/rulebook.html`. Submission format, venues and prize allocation are still TBA
 - Industry sponsors (Jetson, RTX / DGX Spark: in discussion), prizes. Organizer logos come from hidden slide 4 of the deck (img/logos/)
 - GitHub repo for code and submission format, rulebook (eligibility, process and safety metrics)
 - Workshop program, Open Day details, validation site venues

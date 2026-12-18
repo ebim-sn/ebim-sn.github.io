@@ -1,4 +1,4 @@
-/* EBiM-Lite 2026 — shared styles */
+/* EBiM-SN — shared styles */
 :root {
   --accent: #76d7ff;
   --accent-2: #8be36b;
@@ -101,6 +101,12 @@ p { margin: 0 0 1em; }
 .hero h1 .grad {
   background: linear-gradient(90deg, var(--accent), var(--accent-2));
   -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+body[data-page="home"] .hero h1 .grad { display: block; font-size: min(.86em, 8.2vw); }
+.hero h1 .kw { display: inline-block; }
+@media (max-width: 640px) {
+  body[data-page="home"] .hero { padding: 48px 0; }
+  .hero-meta span:first-child { flex-basis: 100%; }
 }
 .hero .subtitle { font-size: clamp(1.05rem, 2vw, 1.25rem); color: var(--text-muted); max-width: 760px; margin-bottom: 28px; }
 .hero-meta { display: flex; flex-wrap: wrap; gap: 10px 22px; color: var(--text-light); font-size: .95rem; margin-bottom: 32px; }
@@ -261,6 +267,7 @@ td.price-free { color: #2f8a17; font-weight: 700; }
 .task {
   display: grid; grid-template-columns: 1fr 1.2fr; gap: 40px; padding: 48px 0; border-bottom: 1px solid var(--border);
 }
+.task > div { min-width: 0; }
 .task:last-child { border-bottom: none; }
 .task h3 { font-size: 1.6rem; font-weight: 800; }
 .task .lead { color: var(--text-mid); font-size: 1.02rem; }
@@ -364,12 +371,12 @@ footer .bottom { border-top: 1px solid var(--border-dark); padding-top: 20px; di
 
 /* ---------- Figures ---------- */
 figure { margin: 0; }
-.fig img { width: 100%; border-radius: var(--radius); border: 1px solid var(--border); background: #fff; }
+.fig img { width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--border); background: #fff; }
 .fig figcaption { font-size: .82rem; color: var(--text-muted); margin-top: 8px; text-align: center; }
 section.dark .fig img { border-color: var(--border-dark); }
 .fig.cover img { aspect-ratio: 16 / 10; object-fit: cover; }
 .fig.contain img { aspect-ratio: 16 / 10; object-fit: contain; padding: 8px; }
-.track-img { height: 180px; margin: -26px -26px 18px; overflow: hidden; border-radius: var(--radius) var(--radius) 0 0; }
+.track-img { aspect-ratio: 16 / 9; margin: -26px -26px 18px; overflow: hidden; border-radius: var(--radius) var(--radius) 0 0; }
 .track-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
 .track-card:hover .track-img img { transform: scale(1.04); }
 .task-figs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 20px; }
@@ -393,7 +400,15 @@ section.dark .fig img { border-color: var(--border-dark); }
   .lang-switch { margin-left: auto; }
   .nav-toggle { margin-left: 10px; }
 }
-@media (max-width: 380px) { .lang-switch svg { display: none; } .lang-switch { padding-left: 3px; } }
+@media (max-width: 420px) {
+  .nav .container { gap: 8px; }
+  .nav-toggle { margin-left: 0; }
+}
+@media (max-width: 380px) {
+  .lang-switch svg { display: none; }
+  .lang-switch { padding-left: 3px; }
+  .lang-switch a { padding-inline: 8px; }
+}
 
 /* ---------- Dropdowns ---------- */
 .nav-links > li { position: relative; }
@@ -467,7 +482,7 @@ section.dark .placeholder h3 { color: #fff; }
 .track-summary small { display: block; font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; color: var(--text-muted); }
 .track-summary b { font-size: .92rem; color: var(--text-dark); }
 @media (max-width: 640px) {
-  .track-summary { grid-template-columns: 1fr 1fr; }
+  .track-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); overflow-wrap: anywhere; }
   .track-summary div:nth-child(2) { border-right: none; }
   .track-summary div:nth-child(-n+2) { border-bottom: 1px solid var(--border); }
 }
@@ -489,6 +504,7 @@ section.dark .placeholder h3 { color: #fff; }
   margin-top: 18px; padding: 18px 20px; border-radius: var(--radius);
   background: #fff; border: 1px solid var(--border); border-left: 4px solid var(--accent-2);
 }
+@media (max-width: 420px) { .example :is(th, td) { padding: 8px 6px; } }
 .example h5 { margin: 0 0 10px; font-size: .8rem; text-transform: uppercase; letter-spacing: .1em; color: #2f8a17; }
 .example p { color: var(--text-mid); font-size: .93rem; margin: 0 0 6px; }
 .example .ex-note { font-size: .8rem; color: var(--text-muted); margin: 8px 0 0; }
@@ -544,7 +560,6 @@ section.dark .placeholder h3 { color: #fff; }
 @media (max-width: 380px) { .org-grid { grid-template-columns: 1fr; } }
 
 /* ---------- Traditional Chinese typography ---------- */
-.hero h1 .kw { display: inline-block; }
 html[lang^="zh"] body { font-size: 17px; line-height: 1.8; }
 html[lang^="zh"] h1, html[lang^="zh"] h2, html[lang^="zh"] h3 { line-height: 1.35; letter-spacing: .01em; }
 html[lang^="zh"] .card p, html[lang^="zh"] .card li { font-size: 1rem; line-height: 1.75; }
