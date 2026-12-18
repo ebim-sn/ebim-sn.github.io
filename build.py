@@ -54,7 +54,6 @@ PAGES = {
 NAV = [
     ('[[Home::首頁]]', 'index.html', 'home', [
         ('[[Overview::競賽概覽]]', 'index.html#overview'),
-        ('[[Two Ways to Engage::兩種參與方式]]', 'index.html#engage'),
         ('[[Key Themes::核心主題]]', 'index.html#themes'),
         ('[[Platform::競賽平台]]', 'index.html#platform'),
         ('[[Important Dates::重要日期]]', 'index.html#dates'),

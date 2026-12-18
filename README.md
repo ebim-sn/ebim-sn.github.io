@@ -28,7 +28,7 @@ After changing `css/style.css` or `js/main.js`, bump `ASSET_VERSION` in `build.p
 
 | Page | Status |
 |---|---|
-| `index.html` | Home: overview, ways to engage, key themes, tracks, platform, dates |
+| `index.html` | Home: overview, key themes, tracks, platform, dates |
 | `competition.html` | Eligibility, schedule, courses, tracks, scoring and prizes |
 | `resources.html` | DLI courses and compute per phase |
 | `faq.html` | FAQ |
