@@ -46,9 +46,9 @@
       <h1>Frequently Asked <span class="grad">Questions</span></h1>
       <p class="subtitle">More answers will be added over time. Questions? Email <a href="mailto:ebim.sn@ebim-benchmark.org">ebim.sn@ebim-benchmark.org</a>.</p>
       <div class="toc">
-        <a href="#start">Getting started (6)</a>
-        <a href="#competition">The competition (7)</a>
-        <a href="#compute">Compute (2)</a>
+        <a href="#start">Eligibility &amp; teams (5)</a>
+        <a href="#training">Training &amp; certification (3)</a>
+        <a href="#competition">Simulation &amp; real-robot final (9)</a>
         <a href="#connected">Stay connected (1)</a>
       </div>
     </div>
@@ -56,29 +56,58 @@
 
   <section>
     <div class="container" style="max-width:860px">
-      <h3 id="start" style="margin-bottom:16px">Getting started</h3>
+      <h3 id="start" style="margin-bottom:16px">Eligibility &amp; teams</h3>
       <details><summary>What is EBiM-SN?</summary><div>EBiM-SN 2027 is a robotics competition for university students in Taiwan. Teams train a compact dual-arm mobile robot with two SO-101 arms in Isaac Lab. Finalists test their policies on real robots. See <a href="competition.html#compare">EBiM vs EBiM-SN</a>.</div></details>
-      <details><summary>Who can participate?</summary><div>Teams with at least 2 currently enrolled university students in Taiwan, supervised by a university advisor or a PhD holder in a related field. Each advisor may supervise up to two teams. All fields of study are welcome. See <a href="competition.html#participation">Eligibility</a>.</div></details>
-      <details><summary>How big can a team be? Is there a fee?</summary><div>Up to 6 members (advisor not included). Cross-school teams are allowed and there is no entry fee.</div></details>
-      <details><summary>When is the registration deadline?</summary><div>Registration opens Dec 1 and closes Dec 31, 2026 (UTC+8). <a href="https://docs.google.com/forms/d/e/1FAIpQLSem-YT2w8azXeOMeV2HodeXUucm6FGNrucRZqqLgX75U6WFmA/viewform" target="_blank" rel="noopener">Registration form ↗</a></div></details>
-      <details><summary>Do I need my own robot?</summary><div>No. The organizers provide robots for the 15 teams that advance to real-robot testing.</div></details>
-      <details><summary>What are the course and certification requirements?</summary><div>Complete the six <a href="resources.html#courses">NVIDIA DLI courses</a> by Feb 28, 2027 and earn OpenUSD Foundations certification (NCA-OFW) by Mar 13, 2027. Teams of 2–4 need at least 2 members per course and 1 certified member. Teams of 5–6 need at least 3 per course and 2 certified members. See the <a href="competition.html#courses">requirements</a>.</div></details>
+      <details><summary>Can undergraduates, master's, PhD and in-service master's students all take part?</summary><div>Yes. Anyone currently enrolled at a university or college in Taiwan can register, as long as the team meets the team and advisor rules. Eligibility is based on enrollment, not nationality or field of study. Students with no robotics or AI experience are welcome too.</div></details>
+      <details><summary>How many people per team? Can we form a cross-school team?</summary><div>Each team has 2 to 6 students currently enrolled at universities or colleges in Taiwan, not counting the advisor. Cross-school teams are allowed. Each team needs one advisor: a university faculty member or a PhD holder in a related field. See <a href="competition.html#participation">Eligibility</a>.</div></details>
+      <details><summary>How many teams can one advisor supervise? Can a team list two advisors?</summary><div>One advisor may supervise up to 2 teams. The registration form currently takes only 1 advisor per team. If you need a co-advisor, email us first; the organizing committee decides whether one can be added.</div></details>
+      <details><summary>Is there a fee? Do we need to buy a robot?</summary><div>No. There is no entry fee, and you do not need your own robot to register or compete. Teams that reach the final use real robots provided by the organizers for practice and competition. Fill in the <a href="https://docs.google.com/forms/d/e/1FAIpQLSem-YT2w8azXeOMeV2HodeXUucm6FGNrucRZqqLgX75U6WFmA/viewform" target="_blank" rel="noopener">registration form ↗</a> by <b>Dec 31, 2026</b>.</div></details>
 
-      <h3 id="competition" style="margin:36px 0 16px">The competition</h3>
-      <details><summary>Is teleoperation allowed?</summary><div>No. All tracks are full autonomy only.</div></details>
+      <h3 id="training" style="margin:36px 0 16px">Training &amp; certification</h3>
+      <details><summary>Does finishing the NVIDIA online courses mean we have the OpenUSD certification?</summary><div>
+        <p>No. The six designated <a href="resources.html#courses">NVIDIA Deep Learning Institute (DLI) courses</a> and the OpenUSD Foundations certification (NCA-OFW) are two separate requirements. The courses must be completed by <b>Feb 28, 2027</b>; the certification must be earned by <b>Mar 13</b>.</p>
+        <div class="table-wrap" style="box-shadow:none">
+          <table>
+            <thead><tr><th>Team size</th><th>Members who must complete each course</th><th>Members who must earn NCA-OFW</th></tr></thead>
+            <tbody>
+              <tr><td>2 to 4</td><td>2</td><td>1</td></tr>
+              <tr><td>5 to 6</td><td>3</td><td>2</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div></details>
+      <details><summary>Do we pay for the certification exam? Can we compete without meeting the certification requirement?</summary><div>The organizers provide exam vouchers that fully cover the designated NCA-OFW certification exam. Course promo codes cannot be used in place of exam vouchers; how to get a voucher will be announced. Teams that do not meet the certification requirement by the deadline lose their eligibility.</div></details>
+      <details><summary>Is compute provided?</summary><div>Teams that meet the course requirement get sponsored graphics processing unit (GPU) compute. How to apply and the available quota will be announced. See <a href="resources.html#compute">Computing resources</a>.</div></details>
+
+      <h3 id="competition" style="margin:36px 0 16px">Simulation &amp; real-robot final</h3>
+      <details><summary>Do we build the simulation scene ourselves? Can we use our own robot?</summary><div>The organizers provide the Universal Scene Description (OpenUSD) (<code>.usd</code>) files needed for the NVIDIA Isaac Lab pre-selection. Teams use the designated dual-arm mobile robot and simulation scene and develop their own autonomous control programs. You do not need to build the competition scene from scratch. When the files are released, how the scene objects are assembled and what may be modified will follow later technical announcements.</div></details>
+      <details><summary>What are the tracks? Can we enter more than one? Is teleoperation allowed?</summary><div>There are three tracks: cable routing, thermal pad pick-and-place, and service robot. Each team may enter several tracks; each track is scored and ranked separately. The overall final ranking is based on cumulative real-robot scores across the three tracks; simulation pre-selection scores do not count. The robot must complete official runs autonomously; teleoperation is not allowed.</div></details>
       <details><summary>How many teams reach the real-robot stage?</summary><div>15 teams: the top 9 from the simulation pre-selection (announced Mar 19, 2027) and 6 more from the repechage / wildcard round (announced Apr 14, 2027).</div></details>
-      <details><summary>How are ties broken?</summary><div>Track 1: completion time. Track 2: raw IoU, then completion time. Track 3: highest completed stage, then total score, then completion time.</div></details>
-      <details><summary>Can my team enter more than one track?</summary><div>Yes. Each track is scored and ranked separately. The overall ranking is based on cumulative scores across all three tracks.</div></details>
-      <details><summary>How do we submit?</summary><div>The submission method, file format and number of resubmissions will be announced. Simulation entries are due Mar 13, 2027. See <a href="competition.html#submission">Submission</a>.</div></details>
-      <details><summary>Where and when is the final? What are the prizes?</summary><div>The final takes place in Taipei in late May 2027. The exact date and venue will be announced. Prizes include over NT$200,000 in total cash awards, an RTX Spark laptop worth at least NT$150,000, AI PCs and GeForce RTX graphics cards. See <a href="competition.html#awards">prize details</a>.</div></details>
+      <details><summary>What do we submit for the simulation pre-selection? Can we resubmit?</summary><div>Simulation entries are due <b>Mar 13, 2027</b>. The submission method, file format and number of resubmissions will follow later technical announcements. See <a href="competition.html#submission">Submission</a>.</div></details>
+      <details><summary>How are ties broken?</summary><div>Cable routing: completion time. Thermal pad pick-and-place: raw Intersection over Union (IoU), then completion time. Service robot: highest completed stage, then total score, then completion time. See the official <a href="rulebook.html">rulebook</a>.</div></details>
+      <details><summary>After the March pre-selection, do we wait until May to start real-robot integration?</summary><div>
+        <p>No need to wait for the month of the final. Once a team qualifies for the final, it moves into real-robot testing and policy tuning; practice slots and equipment use will be announced. <b>Late May is when the real-robot final takes place in Taipei, not when integration starts.</b></p>
+        <div class="table-wrap" style="box-shadow:none">
+          <table>
+            <thead><tr><th>Date (Taiwan time)</th><th>Milestone</th></tr></thead>
+            <tbody>
+              <tr><td>2026/12/31</td><td>Registration closes</td></tr>
+              <tr><td>2027/02/28</td><td>Designated course deadline</td></tr>
+              <tr><td>2027/03/13</td><td>Certification and simulation submission deadline</td></tr>
+              <tr><td>2027/03/19</td><td>First 9 qualifying teams announced</td></tr>
+              <tr><td>2027/04/14</td><td>6 teams from repechage and wildcard announced</td></tr>
+              <tr><td>2027/05/18</td><td>Final real-robot submission</td></tr>
+              <tr><td>Late May 2027</td><td>Real-robot final in Taipei</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div></details>
+      <details><summary>Where is the final? What are the prizes?</summary><div>The real-robot final is planned for late May 2027 in Taipei. The exact date and venue will be announced. See <a href="competition.html#awards">Awards</a> for prizes and cash awards.</div></details>
+      <details><summary>Will teams that do not advance get a certificate of participation?</summary><div>Course completion certificates and the competition certificate of participation are different documents. Who receives a certificate of participation and how will follow later announcements from the organizing committee.</div></details>
       <details><summary>Where are the full rules?</summary><div>In the official <a href="rulebook.html">rulebook</a>. If this website and the rulebook differ, the rulebook prevails.</div></details>
 
-      <h3 id="compute" style="margin:36px 0 16px">Compute</h3>
-      <details><summary>What compute do teams get?</summary><div>Teams that meet the course requirement get sponsored GPU compute. How to apply and the available quota will be announced. See <a href="resources.html#compute">Computing resources</a>.</div></details>
-      <details><summary>How do we apply for compute?</summary><div>The application process will be announced.</div></details>
-
       <h3 id="connected" style="margin:36px 0 16px">Stay connected</h3>
-      <details><summary>How do I get updates?</summary><div>Check this website, or email the organizers at <a href="mailto:ebim.sn@ebim-benchmark.org">ebim.sn@ebim-benchmark.org</a>. Community channels will be listed on the <a href="contact.html">Contact</a> page once available.</div></details>
+      <details><summary>How do I get updates?</summary><div>Check this website and its latest announcements, or email the organizers at <a href="mailto:ebim.sn@ebim-benchmark.org">ebim.sn@ebim-benchmark.org</a>. Community channels will be listed on the <a href="contact.html">Contact</a> page once available.</div></details>
     </div>
   </section>
 
