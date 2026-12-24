@@ -256,9 +256,8 @@ tr:last-child td { border-bottom: none; }
 td.price-free { color: #2f8a17; font-weight: 700; }
 
 /* Keep the two course tables aligned and group each course's details on narrow screens. */
-.course-table th:first-child { width: 8.5rem; }
 .course-table th:nth-child(3) { width: 18%; }
-.course-table th:nth-child(4), .course-table th:last-child { width: 9.5rem; }
+.course-table th:first-child, .course-table th:nth-child(4), .course-table th:last-child { width: 9.5rem; }
 .course-table td:nth-child(2) { text-wrap: balance; }
 .course-table td:empty::before { content: "—"; color: var(--text-muted); }
 .course-table a { color: #086d96; }
