@@ -255,6 +255,25 @@ th { background: var(--bg-light); font-size: .8rem; text-transform: uppercase; l
 tr:last-child td { border-bottom: none; }
 td.price-free { color: #2f8a17; font-weight: 700; }
 
+/* Keep the two course tables aligned and group each course's details on narrow screens. */
+.course-table th:first-child { width: 8.5rem; }
+.course-table th:nth-child(3) { width: 18%; }
+.course-table th:nth-child(4), .course-table th:last-child { width: 9.5rem; }
+.course-table td:nth-child(2) { text-wrap: balance; }
+.course-table td:empty::before { content: "—"; color: var(--text-muted); }
+.course-table a { color: #086d96; }
+@media (max-width: 860px) {
+  .course-table, .course-table tbody { display: block; }
+  .course-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .course-table tr { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; padding: 16px; }
+  .course-table tr + tr { border-top: 1px solid var(--border); }
+  .course-table td { padding: 0; border: 0; font-size: .85rem; }
+  .course-table td:not(.price-free) { color: var(--text-mid); }
+  .course-table td:empty { display: none; }
+  .course-table td:nth-child(2) { order: -2; flex-basis: 100%; font-size: .98rem; font-weight: 500; }
+  .course-table td:nth-child(4), .course-table td:last-child { order: -1; }
+}
+
 /* ---------- Spec list ---------- */
 .spec { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border: 1px solid var(--border-dark); border-radius: var(--radius); overflow: hidden; }
 .spec div { padding: 16px 20px; border-bottom: 1px solid var(--border-dark); }
