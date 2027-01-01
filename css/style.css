@@ -568,12 +568,12 @@ section.dark .placeholder h3 { color: #fff; }
 .org-card.sponsor { justify-content: center; min-height: 170px; }
 .org-card.sponsor .org-logo img { max-height: 48px; max-width: min(260px, 80%); }
 .sponsor-grid {
-  --columns: 5; --gap: 16px;
+  --columns: 4; --gap: 16px;
   display: flex; flex-wrap: wrap; justify-content: center; gap: var(--gap);
 }
 .sponsor-grid .org-card.sponsor {
   width: calc((100% + var(--gap)) / var(--columns) - var(--gap));
-  height: auto; min-height: 140px; justify-content: flex-start;
+  height: auto; min-height: 212px; justify-content: flex-start;
 }
 .org-card.open { border-style: dashed; background: transparent; }
 .org-card.open .status-pill { margin-bottom: 6px; }
@@ -596,3 +596,4 @@ html[lang^="zh"] td, html[lang^="zh"] th { line-height: 1.7; }
 .org-person.ptwa-name { color: #17AFCE; font-weight: 700; }
 
 .btn.is-disabled { opacity: .55; pointer-events: none; cursor: not-allowed; box-shadow: none; }
+.support-row .org-card.sponsor { justify-content: flex-start; padding-top: 34px; }
